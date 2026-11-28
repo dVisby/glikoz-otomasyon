@@ -13,7 +13,7 @@
   "scenes": [
     {
       "type": "photo",
-      "img": "img/sabah.png",
+      "img": "img/ik_sabah.jpg",
       "keyword": "İKİGAİ",
       "hook": true,
       "keywordSub": "Sabah kalkma sebebin ne?",
@@ -26,7 +26,7 @@
     },
     {
       "type": "photo",
-      "img": "img/doga.png",
+      "img": "img/ik_bahce.jpg",
       "keyword": "İKİGAİ",
       "lines": [
         "Japonlar buna ikigai diyor: yaşamaya değer bir hayat."
@@ -34,7 +34,7 @@
     },
     {
       "type": "photo",
-      "img": "img/defter.png",
+      "img": "img/ik_insanlar.jpg",
       "keyword": "10 ÇALIŞMA",
       "lines": [
         "10 çalışma, yaklaşık 136 bin kişi, 7 yıl takip."
@@ -42,7 +42,7 @@
     },
     {
       "type": "photo",
-      "img": "img/sofra.png",
+      "img": "img/ik_cift.jpg",
       "keyword": "%17",
       "lines": [
         "Güçlü amaç, yaklaşık %17 daha düşük ölüm riskiyle ilişkili."
@@ -50,7 +50,7 @@
     },
     {
       "type": "photo",
-      "img": "img/aile.png",
+      "img": "img/ik_sahil.jpg",
       "keyword": "İLİŞKİ",
       "lines": [
         "Gözlemsel bir ilişki; amaç ömrü uzatır demek değil."
@@ -58,7 +58,7 @@
     },
     {
       "type": "photo",
-      "img": "img/kahve.png",
+      "img": "img/ik_yatak.jpg",
       "keyword": "BUGÜNÜN SORUSU",
       "lines": [
         "Seni yataktan kaldıran şey ne?"
@@ -76,7 +76,7 @@
     "#sağlıklıyaşlanma",
     "#yaşamamacı"
   ],
-  "notes": "Sessiz Reels, 17,6 sn. Görseller depodaki 6 farklı sahneden (sabah, doğa, defter, sofra, aile, kahve); Ken Burns açık. Kaynak satırı videodan çıkarıldı, açıklamada. RR 0,83 → '%17 daha düşük, ilişkili'.",
+  "notes": "Sessiz Reels. Görseller 2026-11-28'de RunPod'da FLUX.1-dev ile ikigai'ye özel üretildi (gün doğumu/çay, bahçe, park kalabalığı, yaşlı çift, sahil yürüyüşü, sabah yatak odası); Ken Burns açık. Kaynak satırı videoda yok, açıklamada. RR 0,83 → '%17 daha düşük, ilişkili'.",
   "theme": "krem",
   "capSize": 58,
   "ctaSize": 46,
