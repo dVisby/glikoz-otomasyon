@@ -71,3 +71,5 @@
 - 2026-11-27: 029–032: tuz/su Reels, ikigai Reels (ikisi sessiz), "light" infografik, diş eti carousel; yeni `tools/posts.py` (statik gönderi üretici) ve kehribar "KISMEN" rozeti eklendi; görseller Canva kotası nedeniyle depodan yeniden kullanıldı.
 - 2026-11-28: 030 ikigai revizyonu: 6 farklı görsel + Ken Burns, ilk kare net, kutular üstte, kaynak açıklamaya, kapanış 2,8 sn (toplam 17,6 sn); SEO kuralı RULES.md'ye.
 - 2026-11-28: 030 ikigai v2: önceki görseller beğenilmedi; Canva kotası/Replicate kredisi yoktu, RunPod'da FLUX.1-dev ile 6 ikigai'ye özel görsel üretildi (5. sahne sahil yürüyüşü), pod kapatıldı; metin/ayarlar aynı, 17,6 sn.
+
+- 2026-11-28: 030 ikigai v3 — sahne 5 metni kullanıcıdan, kaynak satırları videoda (srcSize 26, srcDark).
