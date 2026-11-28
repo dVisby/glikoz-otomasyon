@@ -191,7 +191,7 @@ def contact_sheet(e, timing, out_png, from_video=None):
     from PIL import Image
     caps = [l['text'] for l in spoken_lines(e)]
     times = [(l['start'] + l['end']) / 2 for l in timing['lines']]
-    times.append(timing['lines'][-1]['end'] + 0.9 + 4.6)  # end card
+    times.append(timing['lines'][-1]['end'] + e.get('endGap', 0.9) + min(4.6, e.get('endDur', 5.6) - 0.6))  # end card
     tmp = out_png.parent / '_cs'; tmp.mkdir(exist_ok=True)
     if from_video:
         for i, t in enumerate(times):

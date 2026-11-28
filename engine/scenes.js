@@ -528,10 +528,20 @@ function photoOverlay(s, lt) {   // gradients + logo badge + keyword pill + sour
 SCENES.photo = {
   draw(s, lt, a) {
     const im = PHOTOS[s.img]; if (!im) return;
-    const sc = Math.max(W / im.width, H / im.height) * (1.04 + .05 * prog(lt, 0, s.dur || 8));
+    const pr = prog(lt, 0, s.dur || 8);
+    let z0 = 1.04, z1 = 1.09, px = 0, py = -20;   // default: very slow zoom
+    if (EP.kenBurns || s.kb) {   // Ken Burns: episode.kenBurns:true alternates zoom-in / zoom-out with a gentle pan; scene.kb {z:[a,b], x:[a,b], y:[a,b]} overrides
+      const d = (s._i || 0) % 2 ? -1 : 1, k = s.kb || {};
+      const z = k.z || (d > 0 ? [1.06, 1.22] : [1.22, 1.06]), x = k.x || [-d * 28, d * 28], y = k.y || [d * 18, -d * 18];
+      z0 = z[0]; z1 = z[1]; px = x[0] + (x[1] - x[0]) * easeOut(pr); py = y[0] + (y[1] - y[0]) * easeOut(pr); z1 = z0 + (z[1] - z0) * easeOut(pr);
+      const sc2 = Math.max(W / im.width, H / im.height) * z1, dw2 = im.width * sc2, dh2 = im.height * sc2;
+      ctx.save(); ctx.imageSmoothingQuality = 'high'; ctx.drawImage(im, (W - dw2) / 2 + px, (H - dh2) / 2 + py, dw2, dh2); ctx.restore();
+      photoOverlay(s, lt); return;
+    }
+    const sc = Math.max(W / im.width, H / im.height) * (z0 + (z1 - z0) * pr);
     const dw = im.width * sc, dh = im.height * sc;
     ctx.save(); ctx.imageSmoothingQuality = 'high';
-    ctx.drawImage(im, (W - dw) / 2, (H - dh) / 2 - 20 * prog(lt, 0, s.dur || 8), dw, dh);
+    ctx.drawImage(im, (W - dw) / 2, (H - dh) / 2 + py * pr, dw, dh);
     ctx.restore();
     photoOverlay(s, lt);
   },
@@ -646,6 +656,7 @@ function logoBadge(cx, cy, r, shadow = 1) { // the real logo artwork (cream disc
   ctx.restore();
 }
 function drawEndcard(lt) {
+  if (EP.endFast) lt *= EP.endFast;   // episode.endFast (e.g. 2.5): end card animations run that many times faster, so the rows show at once (short outro)
   const R = 300, cx = 540, cy = 780, bg = useBg();
   const a0 = easeOut(prog(lt, 0, .7)), sc = .9 + .1 * a0;
   if (!bg) { ctx.save(); ctx.globalAlpha *= a0; logoBadge(cx, cy, R * sc, 1); ctx.restore(); }   // the brand photo already carries the logo (notebook)
@@ -709,13 +720,13 @@ let EP = null, TL = null;
 async function setup(episode, timing) {
   EP = episode;
   Object.assign(C, THEMES[episode.theme || 'krem']);
-  const endStart = timing.lines[timing.lines.length - 1].end + 0.9;
-  TL = { total: endStart + ENDCARD_DUR, endStart, scenes: [], captions: [] };
+  const endStart = timing.lines[timing.lines.length - 1].end + (EP.endGap != null ? EP.endGap : 0.9);
+  TL = { total: endStart + (EP.endDur || ENDCARD_DUR), endStart, scenes: [], captions: [] };
   let li = 0;
   episode.scenes.forEach(sc => {
     const n = sc.lines.length, lines = timing.lines.slice(li, li + n);
     const start = lines[0].start - SCENE_LEAD;
-    TL.scenes.push(Object.assign({}, sc, { _start: start, _lines: lines }));
+    TL.scenes.push(Object.assign({}, sc, { _start: start, _lines: lines, _i: TL.scenes.length }));
     sc.lines.forEach((ln, k) => {
       const t = typeof ln === 'string' ? ln : ln.text;
       if (ln.nocap) return;   // timed line with no subtitle (e.g. a hook already shown in the keyword pill)
@@ -870,7 +881,9 @@ function render(t) {
     const nx = TL.scenes[i + 1];
     // a full-bleed photo scene crossfades over the previous scene, which stays opaque underneath, so the background
     // (brand photo) never flashes between scenes; other scene types keep the plain fade
-    const a = nx && nx.type === 'photo' && t <= s._end + .5
+    const a = i === 0 && s.type === 'photo' && s._start < .5   // opening photo is fully visible from frame 0 (no brand-photo double exposure)
+      ? (nx && nx.type === 'photo' && t <= s._end + .5 ? 1 : fadeWin(t, -1, s._end, .45))
+      : nx && nx.type === 'photo' && t <= s._end + .5
       ? fadeWin(t, s._start, 1e9, .45)
       : fadeWin(t, s._start, s._end, isLast ? .8 : .45);
     if (a <= 0) return;

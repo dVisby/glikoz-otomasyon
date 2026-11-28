@@ -69,3 +69,4 @@
 - 2026-11-25: 027b: soğuk duş klasik akışın Kuju sesli sürümü (ambient kapalı, motor sesi yok); ses kısa pod ile indirildi.
 - 2026-11-25: 027c: soğuk duş Kuju sesli sürümü 028 tarzı farklı Canva görselleriyle yeniden render edildi (ses/zamanlama aynı).
 - 2026-11-27: 029–032: tuz/su Reels, ikigai Reels (ikisi sessiz), "light" infografik, diş eti carousel; yeni `tools/posts.py` (statik gönderi üretici) ve kehribar "KISMEN" rozeti eklendi; görseller Canva kotası nedeniyle depodan yeniden kullanıldı.
+- 2026-11-28: 030 ikigai revizyonu: 6 farklı görsel + Ken Burns, ilk kare net, kutular üstte, kaynak açıklamaya, kapanış 2,8 sn (toplam 17,6 sn); SEO kuralı RULES.md'ye.
