@@ -691,8 +691,11 @@ function drawEndcard(lt) {
     let font = r.font; const m = font.match(/^(\d+) (\d+)px (.+)$/);
     if (r.k !== 'save' && EP.ctaSize) {   // larger secondary rows, wrapped onto several lines (episode.ctaSize, px)
       const cs = EP.ctaSize; font = `400 ${cs}px ${m[3]}`;
-      const words = r.txt.split(' '), lines = [''];
-      words.forEach(w => { const tr = lines[lines.length - 1] ? lines[lines.length - 1] + ' ' + w : w; if (measure(tr, font) > WRAP && lines[lines.length - 1]) lines.push(w); else lines[lines.length - 1] = tr; });
+      const lines = [''];
+      r.txt.split('\n').forEach((para, pi) => {   // "\n" in a cta text forces a new line (e.g. question, then a hint underneath)
+        if (pi > 0) lines.push('');
+        para.split(' ').forEach(w => { const tr = lines[lines.length - 1] ? lines[lines.length - 1] + ' ' + w : w; if (measure(tr, font) > WRAP && lines[lines.length - 1]) lines.push(w); else lines[lines.length - 1] = tr; });
+      });
       lines.forEach((ln, j) => text(ln, TX + dx, y + 8 + j * cs * 1.22, { font, color: C.ink }));
       ctx.restore();
       y += lines.length * cs * 1.22 + 46;
@@ -820,7 +823,7 @@ function background() {
 function drawCaptions(t) {
   for (const c of TL.captions) {
     const a = fadeWin(t, c.start, c.end, .25); if (a <= 0) continue;
-    const cs = EP.capSize || 50, font = `300 ${cs}px Jost`, lines = wrapLines(c.text, font, 880), lh = Math.round(cs * 1.32), y0 = ((EP.host && EP.host.capY && hostState(c.start + .3)) ? EP.host.capY : (EP.capY || 1385)) - (lines.length - 1) * lh / 2;   // host.capY: subtitle height while the presenter clip is on screen   // EP.capY moves subtitles (e.g. into an empty upper half)
+    const cs = EP.capSize || 50, font = `300 ${cs}px Jost`, lines = wrapLines(c.text, font, 880), lh = Math.round(cs * 1.32), y0 = ((EP.host && EP.host.capY && hostState(c.start + .3)) ? EP.host.capY : ((TL.scenes[c._sc] && TL.scenes[c._sc].capY) || EP.capY || 1385)) - (lines.length - 1) * lh / 2;   // host.capY: subtitle height while the presenter clip is on screen   // EP.capY moves subtitles (e.g. into an empty upper half)
     const dy = (1 - easeOut(prog(t, c.start, c.start + .4))) * 14;
     if (C.capBox) {
       const wmax = Math.max(...lines.map(l => measure(l, font)));

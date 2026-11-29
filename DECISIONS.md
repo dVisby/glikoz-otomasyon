@@ -53,3 +53,4 @@
 - 2026-11-28: Motor: `kenBurns` (sahne `kb` ile özelleştirilir), `endGap`/`endDur`/`endFast` (kısa kapanış), ilk foto sahnesi 0. kareden opak (çift pozlama yok); contact sheet kapanış karesi `endGap/endDur`'a uyar. SEO anahtar kelime kuralı `RULES.md`'ye eklendi.
 
 - 2026-11-28: Kaynak satırı boyutu `srcSize` ile ayarlanabilir (varsayılan 22); `srcDark` krem kutu + koyu yazı. Bölüm 030'da 26 px.
+- 2026-11-29: Motor: sahnede `capY` (altyazı yüksekliğini o sahne için değiştirir; ana nesne boş bölgeyi kapatıyorsa) ve CTA metinlerinde `\n` ile zorunlu satır kırma (ör. soru + altında 'Yorumlarda paylaş'). 029 v2'de kullanıldı.

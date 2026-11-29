@@ -73,3 +73,5 @@
 - 2026-11-28: 030 ikigai v2: önceki görseller beğenilmedi; Canva kotası/Replicate kredisi yoktu, RunPod'da FLUX.1-dev ile 6 ikigai'ye özel görsel üretildi (5. sahne sahil yürüyüşü), pod kapatıldı; metin/ayarlar aynı, 17,6 sn.
 
 - 2026-11-28: 030 ikigai v3 — sahne 5 metni kullanıcıdan, kaynak satırları videoda (srcSize 26, srcDark).
+
+- 2026-11-29: 029 v2 — Muharrem'in düzeltmeleri: açılış marka karesi kaldırıldı (ilk kare doğrudan hook); 'üst tansiyon' → 'Büyük tansiyon'; uzun vade ve özet cümleleri yeniden yazıldı; CTA güncellendi; kırmızı mercimek çorbası dahil 8 yeni görsel RunPod'da FLUX.1-dev ile üretildi (Canva kotası/Replicate kredisi yok; iki pod, toplam ≈ 30 dk, ≈ $0,4; pod'lar kapatıldı). Düzen: pillY 290, badgeY 130, capY 700 (takvim sahnesi capY 1540).

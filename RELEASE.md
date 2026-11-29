@@ -40,6 +40,7 @@
 - [ ] Logo kartı ve çağrı metinleri doğru, taşma yok
 - [ ] aciklama.txt kaynakları ve hashtag'leri içeriyor
 | 029 | Bol su tuzun zararını siler mi? (Mit mi gerçek mi) | 2026-11-27 | 39,5 sn sessiz Reels, "KISMEN DOĞRU" rozeti; Kanbay (n=10) |
+| 029 v2 | Aynı bölüm, revizyon | 2026-11-29 | 41,6 sn sessiz Reels; açılış marka karesi kaldırıldı, 8 sahneye özel FLUX görseli (kırmızı mercimek çorbası dahil), "büyük tansiyon", uzun vade ve özet cümleleri Muharrem'in metniyle, CTA: "Yorumlarda paylaş" + "her zaman tuz koyan arkadaşına"; Kanbay (n=10) |
 | 030 | Hayatta amaç / ikigai | 2026-11-28 |  17,6 sn sessiz Reels; v2: ikigai'ye özel 6 yeni FLUX görseli (RunPod), Ken Burns, kaynak açıklamada; Cohen 2016 (RR 0,83, gözlemsel) |
 | 031 | "Light" ürün tuzağı | 2026-11-27 | Tek sayfa infografik 1080x1350; Nguyen 2016 / USDA 2014 (ABD) |
 | 032 | Diş eti kanaması ve kan şekeri | 2026-11-27 | 7 kartlık carousel 1080x1350; Stohr 2021, Wang 2014, Umezaki 2025 |
