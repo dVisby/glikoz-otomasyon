@@ -662,6 +662,22 @@ function drawEndcard(lt) {
   if (!bg) { ctx.save(); ctx.globalAlpha *= a0; logoBadge(cx, cy, R * sc, 1); ctx.restore(); }   // the brand photo already carries the logo (notebook)
   const pp = prog(lt, .9, 1.9);   // one soft ring pulse around the badge
   if (!bg && pp > 0 && pp < 1) { ctx.save(); ctx.strokeStyle = `rgba(94,107,59,${(1 - pp) * .45})`; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(cx, cy, R + 10 + pp * 60, 0, Math.PI * 2); ctx.stroke(); ctx.restore(); }
+  if (EP.endcard && bg) {   // episode.endcard {title, action, ask}: three left-aligned lines of one size (replaces Kaydet/Yorum/Paylaş rows)
+    const E = EP.endcard, PX = 70, PW = 780, TXL = PX + 50, WR = PW - 100, SZ = E.size || 52, LH = Math.round(SZ * 1.28), GAP = 40;
+    const f = `700 ${SZ}px Sans`;
+    const blocks = [[E.title, C.gold], [E.action, C.ink], [E.ask, C.ink]].filter(b => b[0]).map(b => ({ l: wrapLines(b[0], f, WR), c: b[1] }));
+    const H = 70 + blocks.reduce((a, b) => a + b.l.length * LH, 0) + GAP * (blocks.length - 1) + 50, Y0 = 520;
+    const pa = easeOut(prog(lt, .3, .9));
+    ctx.save(); ctx.globalAlpha *= pa * .94; ctx.fillStyle = '#FBF8F2'; ctx.shadowColor = 'rgba(80,70,50,.14)'; ctx.shadowBlur = 34;
+    roundRect(PX, Y0, PW, H, 38); ctx.fill(); ctx.restore();
+    let y = Y0 + 70 + SZ * .8;
+    blocks.forEach((b, bi) => {
+      const a = easeOut(prog(lt, .7 + bi * .6, 1.2 + bi * .6));
+      b.l.forEach((ln, i) => text(ln, TXL + (1 - a) * 20, y + i * LH, { font: f, color: b.c, alpha: a }));
+      y += b.l.length * LH + GAP;
+    });
+    return;
+  }
   const cta = Object.assign({}, CTA_DEFAULT, EP.cta || {});
   const rows = [
     { k: 'save', txt: cta.save, t: 2.5, size: 56, font: '400 40px Jost', color: C.gold, txtColor: C.ink },

@@ -34,6 +34,7 @@ Son cümleden 0,9 sn sonra 5,6 sn süren kart eklenir: krem rozet üzerinde anim
 
 - Bölüm seviyesinde `ambient` (true/false): arka plan uğultusu. Krem temada varsayılan kapalı (yalnızca ses), koyu temada açık.
 - Bölüm seviyesinde `ctaNote` (metin) ve `ctaNoteSize` (px, varsayılan 34): çağrı satırlarının altına küçük gri not yazar (ör. "Detaylar açıklamada"); varsa kart paneli biraz uzar.
+- Bölüm seviyesinde `endcard` `{title, action, ask, size?}` (2026-11-30): kapanış kartını Kaydet/Yorum/Paylaş satırları yerine, krem panelde sola dayalı, aynı boyutta (varsayılan 52 px) üç satırla çizer; ilk satır zeytin, diğerleri koyu. Yalnız marka fotoğraflı (brandBg) krem temada çalışır.
 - Bölüm seviyesinde `ctaSize` (px): son karttaki yorum/paylaş satırlarını bu boyutta, gerekirse birden çok satıra kırarak yazar (Kaydet satırı yokken kullanışlı).
 - Bölüm seviyesinde `capSize` (px, varsayılan 50): altyazı yazı boyutu; sessiz/müzikli kullanımda okunabilirlik için 60–64 önerilir.
 

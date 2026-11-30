@@ -44,4 +44,4 @@
 | 030 | Hayatta amaç / ikigai | 2026-11-28 |  17,6 sn sessiz Reels; v2: ikigai'ye özel 6 yeni FLUX görseli (RunPod), Ken Burns, kaynak açıklamada; Cohen 2016 (RR 0,83, gözlemsel) |
 | 031 | "Light" ürün tuzağı | 2026-11-27 | Tek sayfa infografik 1080x1350; Nguyen 2016 / USDA 2014 (ABD) |
 | 032 | Diş eti kanaması ve kan şekeri | 2026-11-27 | 7 kartlık carousel 1080x1350; Stohr 2021, Wang 2014, Umezaki 2025 |
-| 032b | Diş eti kanaması diyabet belirtisi mi? (Reels) | 2026-11-30 | 33,2 sn sessiz Reels, 5 Pexels fotoğrafı (ücretsiz lisans); carousel kartlarına dokunulmadı; Stöhr 2021 (SRR 1,26, gözlemsel), Wang 2014 / JAMA 2013 açıklamada ("kanıt tartışmalı") |
+| 032b | Diş eti kanaması diyabet belirtisi mi? (Reels) | 2026-11-30 | 33,3 sn sessiz Reels, 5 Pexels fotoğrafı; yalnız kanca hapı, yeni `endcard` kapanışı; carousel kartlarına dokunulmadı; Stöhr 2021 (SRR 1,26, gözlemsel), Wang 2014 / JAMA 2013 açıklamada |

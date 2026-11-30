@@ -22,14 +22,12 @@
           "text": "Diş eti kanaması diyabet belirtisi mi?",
           "nocap": true
         },
-        "Çoğu zaman sebep plak.",
         "Diş etin, kan şekerinin sessizce dile gelme yöntemi olabilir."
       ]
     },
     {
       "type": "photo",
       "img": "img/g3.jpg",
-      "keyword": "KISIR DÖNGÜ",
       "lines": [
         "Diyabet diş etini zorlayabilir.",
         "Diş eti hastalığı da şeker kontrolünü zorlaştırabilir.",
@@ -39,7 +37,6 @@
     {
       "type": "photo",
       "img": "img/g4.jpg",
-      "keyword": "%26",
       "lines": [
         "İleri diş eti hastalığı olanlarda diyabet riski yaklaşık %26 daha yüksek bulundu."
       ]
@@ -47,7 +44,6 @@
     {
       "type": "photo",
       "img": "img/g5.jpg",
-      "keyword": "İYİ HABER",
       "lines": [
         "İyi haber şu ki; diş eti bakımı bu döngüyü yumuşatmaya yardım edebilir."
       ]
@@ -55,13 +51,12 @@
     {
       "type": "photo",
       "img": "img/g2.jpg",
-      "keyword": "GEÇER DEME",
       "lines": [
         "Ama “geçer” deyip geçme: diş hekimi kontrollerini düzenli yaptır."
       ]
     }
   ],
-  "caption": "Diş eti kanaması diyabet belirtisi mi? 🦷 Çoğu zaman sebep plak ve yetersiz ağız bakımıdır; ama diş eti hastalığı ile kan şekeri arasında iki yönlü bir ilişki var.\n\nDiyabet diş eti hastalığı riskini artırabiliyor, diş eti hastalığı da kan şekeri kontrolünü zorlaştırabiliyor. 10 çalışmanın birleştirildiği bir analizde (yaklaşık 428 bin kişi; Scientific Reports, 2021), ileri diş eti hastalığı (periodontitis) olanlarda sonradan diyabet gelişme riski yaklaşık %26 daha yüksek bulundu. Bu gözlemsel bir ilişki: neden-sonuç kanıtı değil.\n\nİyi haber: diyabetli kişilerde diş eti tedavisi sonrası 3. ayda HbA1c ortalama 0,36 puan daha düşük bulundu (PLOS ONE, 2014). Fark küçük; 6. ayda aynı etki görülmedi ve daha büyük bir çok merkezli çalışmada (JAMA, 2013) HbA1c'de fark çıkmadı. Yani kanıt hâlâ tartışmalı, ama diş eti bakımı her durumda önemli.\n\nHer diş eti kanaması diyabet belirtisi değildir. Ama “geçer” deyip geçme: diş hekimi kontrollerini düzenli yaptır.\n\n💾 Kaydet: randevunu hatırlamak için · 💬 Son diş kontrolün ne zaman? · 📤 Randevuyu erteleyene gönder",
+  "caption": "Diş eti kanaması diyabet belirtisi mi? 🦷 Çoğu zaman sebep plak ve yetersiz ağız bakımıdır; ama diş eti hastalığı ile kan şekeri arasında iki yönlü bir ilişki var.\n\nDiyabet diş eti hastalığı riskini artırabiliyor, diş eti hastalığı da kan şekeri kontrolünü zorlaştırabiliyor. 10 çalışmanın birleştirildiği bir analizde (yaklaşık 428 bin kişi; Scientific Reports, 2021), ileri diş eti hastalığı (periodontitis) olanlarda sonradan diyabet gelişme riski yaklaşık %26 daha yüksek bulundu. Bu gözlemsel bir ilişki: neden-sonuç kanıtı değil.\n\nİyi haber: diyabetli kişilerde diş eti tedavisi sonrası 3. ayda HbA1c ortalama 0,36 puan daha düşük bulundu (PLOS ONE, 2014). Fark küçük; 6. ayda aynı etki görülmedi ve daha büyük bir çok merkezli çalışmada (JAMA, 2013) HbA1c'de fark çıkmadı. Yani kanıt hâlâ tartışmalı, ama diş eti bakımı her durumda önemli.\n\nHer diş eti kanaması diyabet belirtisi değildir. Ama “geçer” deyip geçme: diş hekimi kontrollerini düzenli yaptır.\n\n💾 Kaydet: diş kontrolünü hatırlamak için · 💬 Son diş kontrolün ne zaman? Yorumlarda paylaş · 📤 Sorun yaşayan bir arkadaşınla paylaş",
   "sources": [
     "Stöhr J ve ark. Bidirectional association between periodontal disease and diabetes mellitus: a systematic review and meta-analysis of cohort studies. Sci Rep 2021;11:13686 (periodontitis → insidans diyabet: SRR 1,26 [%95 GA 1,12–1,41], 10 çalışma, 427.620 katılımcı; gözlemsel)",
     "Wang X ve ark. The effect of periodontal treatment on hemoglobin A1c levels of diabetic patients: a systematic review and meta-analysis. PLoS One 2014;9(9):e108412 (10 RKÇ, 1.135 hasta; 3. ayda HbA1c −0,36 puan [−0,52; −0,19]; 6. ayda etki yok)",
@@ -85,10 +80,15 @@
   },
   "captionDisclaimer": false,
   "kenBurns": true,
-  "pillY": 290,
+  "pillY": 430,
   "badgeY": 130,
   "pillSize": 64,
   "endGap": 0.2,
-  "endDur": 2.8,
-  "endFast": 2.5
+  "endDur": 5.0,
+  "endFast": 1,
+  "endcard": {
+    "title": "Diş etin konuşuyorsa, dinle.",
+    "action": "Sorun varsa ihmal etme, bir diş kontrolü planla.",
+    "ask": "Sorun yaşayan bir arkadaşınla paylaş."
+  }
 }
