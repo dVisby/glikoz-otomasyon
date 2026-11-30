@@ -54,3 +54,4 @@
 
 - 2026-11-28: Kaynak satırı boyutu `srcSize` ile ayarlanabilir (varsayılan 22); `srcDark` krem kutu + koyu yazı. Bölüm 030'da 26 px.
 - 2026-11-29: Motor: sahnede `capY` (altyazı yüksekliğini o sahne için değiştirir; ana nesne boş bölgeyi kapatıyorsa) ve CTA metinlerinde `\n` ile zorunlu satır kırma (ör. soru + altında 'Yorumlarda paylaş'). 029 v2'de kullanıldı.
+- 2026-11-30: Kısa CTA metinleri (≈≤28 karakter satır) kapanış kartında taşmayı önler; ctaSize yalnız Kaydet satırı yokken kullanılmalı. Stok fotoğraf: kullanıcı indirir, Pexels kredileri episode.json notes içinde.

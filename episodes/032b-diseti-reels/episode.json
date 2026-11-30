@@ -1,0 +1,94 @@
+{
+  "id": "032b",
+  "slug": "diseti-reels",
+  "title": "Diş eti kanaması diyabet belirtisi mi?",
+  "coverTitle": "Diş eti kanaması",
+  "coverSub": "diyabet | belirtisi mi?",
+  "date": "2026-11-30",
+  "voice": {
+    "name": "AURA VOX",
+    "voice_id": "jk1pqab9OzEmS07w0u2T",
+    "model": "eleven_v4"
+  },
+  "scenes": [
+    {
+      "type": "photo",
+      "img": "img/g1.jpg",
+      "keyword": "DİŞ ETİ KANAMASI",
+      "hook": true,
+      "keywordSub": "Diyabet belirtisi mi?",
+      "lines": [
+        {
+          "text": "Diş eti kanaması diyabet belirtisi mi?",
+          "nocap": true
+        },
+        "Çoğu zaman sebep plak.",
+        "Diş etin, kan şekerinin sessizce dile gelme yöntemi olabilir."
+      ]
+    },
+    {
+      "type": "photo",
+      "img": "img/g3.jpg",
+      "keyword": "KISIR DÖNGÜ",
+      "lines": [
+        "Diyabet diş etini zorlayabilir.",
+        "Diş eti hastalığı da şeker kontrolünü zorlaştırabilir.",
+        "Bir kısır döngü gibi."
+      ]
+    },
+    {
+      "type": "photo",
+      "img": "img/g4.jpg",
+      "keyword": "%26",
+      "lines": [
+        "İleri diş eti hastalığı olanlarda diyabet riski yaklaşık %26 daha yüksek bulundu."
+      ]
+    },
+    {
+      "type": "photo",
+      "img": "img/g5.jpg",
+      "keyword": "İYİ HABER",
+      "lines": [
+        "İyi haber şu ki; diş eti bakımı bu döngüyü yumuşatmaya yardım edebilir."
+      ]
+    },
+    {
+      "type": "photo",
+      "img": "img/g2.jpg",
+      "keyword": "GEÇER DEME",
+      "lines": [
+        "Ama “geçer” deyip geçme: diş hekimi kontrollerini düzenli yaptır."
+      ]
+    }
+  ],
+  "caption": "Diş eti kanaması diyabet belirtisi mi? 🦷 Çoğu zaman sebep plak ve yetersiz ağız bakımıdır; ama diş eti hastalığı ile kan şekeri arasında iki yönlü bir ilişki var.\n\nDiyabet diş eti hastalığı riskini artırabiliyor, diş eti hastalığı da kan şekeri kontrolünü zorlaştırabiliyor. 10 çalışmanın birleştirildiği bir analizde (yaklaşık 428 bin kişi; Scientific Reports, 2021), ileri diş eti hastalığı (periodontitis) olanlarda sonradan diyabet gelişme riski yaklaşık %26 daha yüksek bulundu. Bu gözlemsel bir ilişki: neden-sonuç kanıtı değil.\n\nİyi haber: diyabetli kişilerde diş eti tedavisi sonrası 3. ayda HbA1c ortalama 0,36 puan daha düşük bulundu (PLOS ONE, 2014). Fark küçük; 6. ayda aynı etki görülmedi ve daha büyük bir çok merkezli çalışmada (JAMA, 2013) HbA1c'de fark çıkmadı. Yani kanıt hâlâ tartışmalı, ama diş eti bakımı her durumda önemli.\n\nHer diş eti kanaması diyabet belirtisi değildir. Ama “geçer” deyip geçme: diş hekimi kontrollerini düzenli yaptır.\n\n💾 Kaydet: randevunu hatırlamak için · 💬 Son diş kontrolün ne zaman? · 📤 Randevuyu erteleyene gönder",
+  "sources": [
+    "Stöhr J ve ark. Bidirectional association between periodontal disease and diabetes mellitus: a systematic review and meta-analysis of cohort studies. Sci Rep 2021;11:13686 (periodontitis → insidans diyabet: SRR 1,26 [%95 GA 1,12–1,41], 10 çalışma, 427.620 katılımcı; gözlemsel)",
+    "Wang X ve ark. The effect of periodontal treatment on hemoglobin A1c levels of diabetic patients: a systematic review and meta-analysis. PLoS One 2014;9(9):e108412 (10 RKÇ, 1.135 hasta; 3. ayda HbA1c −0,36 puan [−0,52; −0,19]; 6. ayda etki yok)",
+    "Engebretson SP ve ark. Effect of nonsurgical periodontal therapy on glycemic control in type 2 diabetes: a randomized clinical trial. JAMA 2013;310(23):2523-32 (6. ayda HbA1c'de fark yok)",
+    "Umezaki Y ve ark. Front Clin Diabetes Healthc 2025 (sistematik derleme, HbA1c ve CRP)"
+  ],
+  "hashtags": [
+    "#glikozgünlüğüm",
+    "#dişeti",
+    "#diyabet",
+    "#kansekeri",
+    "#sağlıklıyaşam"
+  ],
+  "notes": "Sessiz Reels. Metin Muharrem'in 2026-11-30 onayladığı carousel akışı (kart 2 'çoğu zaman sebep plak' kancanın hemen ardına, 'sessizce dile gelme' cümlesi). Görseller Pexels (serbest lisans): g1 Miriam Alonso 7622547, g2 Karola G 6627534 27177598, g3 Klaus Nielsen 6303706, g4 Pavel Danilyuk 6812570, g5 Sora Shimazaki 5938281 13579612. Kaynak satırları videoda yok, açıklamada. HbA1c düşüşü açıklamada 'kanıt tartışmalı' notuyla.",
+  "theme": "krem",
+  "capSize": 58,
+  "cta": {
+    "save": "Randevunu hatırlamak için.",
+    "comment": "Son diş kontrolün ne zaman?",
+    "share": "Randevuyu erteleyene gönder."
+  },
+  "captionDisclaimer": false,
+  "kenBurns": true,
+  "pillY": 290,
+  "badgeY": 130,
+  "pillSize": 64,
+  "endGap": 0.2,
+  "endDur": 2.8,
+  "endFast": 2.5
+}
