@@ -45,3 +45,4 @@
 | 031 | "Light" ürün tuzağı | 2026-11-27 | Tek sayfa infografik 1080x1350; Nguyen 2016 / USDA 2014 (ABD) |
 | 032 | Diş eti kanaması ve kan şekeri | 2026-11-27 | 7 kartlık carousel 1080x1350; Stohr 2021, Wang 2014, Umezaki 2025 |
 | 032b | Diş eti kanaması diyabet belirtisi mi? (Reels) | 2026-11-30 | 33,3 sn sessiz Reels, 5 Pexels fotoğrafı; yalnız kanca hapı, yeni `endcard` kapanışı; carousel kartlarına dokunulmadı; Stöhr 2021 (SRR 1,26, gözlemsel), Wang 2014 / JAMA 2013 açıklamada |
+| 033 | Omega-3: haftada 2 kere balık (Reels) | 2026-12-01 | 37,8 sn sessiz Reels, 6 Canva görseli (AI üretimi, görsel temsili); yalnız kanca hapı; AHA, NIH ODS, AHA 2017/2019, Cochrane 2018; takviye ifadesi "kanıtlanmadı; doktoruna danış" |
