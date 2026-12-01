@@ -79,3 +79,4 @@
 - 2026-11-30: 032b v2 — hap pillY 430 ve yalnız kanca hapı, plak cümlesi videodan çıktı, yeni endcard kapanışı (Muharrem metni).
 - 2026-12-01: 033 omega-3 balık Reels — görseller Canva generate-image ile üretildi (Muharrem indirip canva klasörüne koydu; sandbox Canva indirmesi engelli), iki takviye ekranı tek sahnede birleşti, üst başlıklar kaldırıldı.
 - 2026-12-01: 033 metin düzeltmeleri (Muharrem): sahne 1 "...balık ye.", "yakından ilişkili", takviye cümlesi "net bir kanıt bulunmadığından... mutlaka doktoruna danış"; açıklama videodan farklı yeniden yazıldı, CTA aynı; süre 41,2 sn.
+- 2026-12-01: 033 açıklama Muharrem metniyle güncellendi.
