@@ -1,98 +1,98 @@
 {
- "id": "033",
- "slug": "omega3-balik",
- "title": "Haftada 2 kere balık: neden?",
- "coverTitle": "Haftada 2 kere balık",
- "coverSub": "kalbin için | neden?",
- "date": "2026-12-01",
- "voice": {
-  "name": "AURA VOX",
-  "voice_id": "jk1pqab9OzEmS07w0u2T",
-  "model": "eleven_v4"
- },
- "scenes": [
-  {
-   "type": "photo",
-   "img": "img/01-izgara.jpg",
-   "keyword": "Kalbin için",
-   "hook": true,
-   "keywordSub": "haftada 2 kere balık: neden?",
-   "lines": [
+  "id": "033",
+  "slug": "omega3-balik",
+  "title": "Haftada 2 kere balık ye",
+  "coverTitle": "Haftada 2 kere balık",
+  "coverSub": "kalbin için",
+  "date": "2026-12-01",
+  "voice": {
+    "name": "AURA VOX",
+    "voice_id": "jk1pqab9OzEmS07w0u2T",
+    "model": "eleven_v4"
+  },
+  "scenes": [
     {
-     "text": "Kalbin için haftada 2 kere balık: neden?",
-     "nocap": true
+      "type": "photo",
+      "img": "img/01-izgara.jpg",
+      "keyword": "Kalbin için",
+      "hook": true,
+      "keywordSub": "haftada 2 kere balık ye.",
+      "lines": [
+        {
+          "text": "Kalbin için haftada 2 kere balık ye.",
+          "nocap": true
+        }
+      ]
+    },
+    {
+      "type": "photo",
+      "img": "img/02-firin.jpg",
+      "lines": [
+        "Amerikan Kalp Derneği (AHA) haftada 2 porsiyon balık yemeyi ve kızartma yerine ızgara, fırın ya da haşlamayı öneriyor."
+      ],
+      "source": "Kaynak: Amerikan Kalp Derneği (AHA)"
+    },
+    {
+      "type": "photo",
+      "img": "img/03-yagli-baliklar.jpg",
+      "lines": [
+        "1 porsiyon ≈ 100 g pişmiş balık. Özellikle uskumru, sardalya (bizde hamsi) gibi yağlı balıklar."
+      ],
+      "source": "Kaynak: AHA · hamsi: yerel örnek"
+    },
+    {
+      "type": "photo",
+      "img": "img/04-tabak.jpg",
+      "lines": [
+        "Balık (ve içindeki omega-3) kalp-damar sağlığıyla yakından ilişkili."
+      ],
+      "source": "Kaynak: AHA · NIH ODS"
+    },
+    {
+      "type": "photo",
+      "img": "img/05-ceviz-keten.jpg",
+      "lines": [
+        "Ceviz, keten tohumu gibi bitkisel kaynaklardan omega-3 alabilirsin; ama balığın yerini tam olarak tutmaz."
+      ],
+      "source": "Kaynak: NIH ODS"
+    },
+    {
+      "type": "photo",
+      "img": "img/06-takviye.jpg",
+      "lines": [
+        "Balık yağı takviyesinin kalp hastalığını önlediğine dair net bir kanıt bulunmadığından, takviye almadan önce mutlaka doktoruna danış."
+      ],
+      "source": "Kaynak: AHA 2017 · AHA 2019 · Cochrane 2018"
     }
-   ]
+  ],
+  "caption": "🐟 Kalp sağlığı için tabağına haftada iki kez balık koymak iyi bir başlangıç. Amerikan Kalp Derneği (AHA) bu sıklığı öneriyor; pişirme şekli de önemli: kızartmak yerine ızgara, fırın ya da haşlama.\n\nBir porsiyon yaklaşık 100 g pişmiş balık demek. Uskumru, sardalya, hamsi gibi yağlı balıklar omega-3 (EPA ve DHA) açısından zengin kaynaklar. Balık sevmiyorsan ceviz ve keten tohumundaki bitkisel omega-3 (ALA) bir seçenek, ama vücut ALA'yı EPA ve DHA'ya sınırlı çeviriyor.\n\nTakviyede temkinli ol: balık yağı kapsüllerinin kalp hastalığını önlediğine dair net bir kanıt yok. Bazı durumlarda (ör. yüksek trigliserit) doktor önerebilir; almadan önce mutlaka doktoruna danış.\n\nSen balığını nasıl yiyorsun? Kızartılmış mı, ızgara mı, fırında mı yoksa haşlama mı? Yorumlarda paylaş 👇",
+  "sources": [
+    "AHA, Fish and omega-3 fatty acids: https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/fish-and-omega-3-fatty-acids",
+    "Siscovick DS ve ark. AHA bilimsel görüş, omega-3 takviyesi ve kalp hastalığı. Circulation 2017: https://www.ahajournals.org/doi/10.1161/cir.0000000000000482",
+    "Skulas-Ray AC ve ark. AHA bilimsel görüş, reçeteli omega-3 ve trigliserit. Circulation 2019: https://www.ahajournals.org/doi/pdf/10.1161/CIR.0000000000000709",
+    "Abdelhamid AS ve ark. Cochrane 2018 (79 çalışma, 112.059 kişi): https://www.cochrane.org/news/new-cochrane-health-evidence-challenges-belief-omega-3-supplements-reduce-risk-heart-disease",
+    "NIH Office of Dietary Supplements, Omega-3 Fatty Acids (tüketici): https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/"
+  ],
+  "hashtags": [
+    "#glikozgünlüğüm",
+    "#omega3",
+    "#sağlıklıbeslenme",
+    "#kalpsağlığı",
+    "#longevity"
+  ],
+  "notes": "Hazırlık dokümanı madde 8 (3. sürüm). Sessiz Reels. \"Bizde hamsi\" yerel örnek, AHA'ya atfedilmiyor. Omega-3 ile kalp sağlığı ilişkisi balık yemeyle ilişkili olarak verildi. Görseller: gerçek görsellerle değiştirilecek (şu an önizleme yer tutucusu).",
+  "theme": "krem",
+  "capSize": 58,
+  "ctaSize": 46,
+  "kenBurns": true,
+  "captionDisclaimer": false,
+  "pillY": 290,
+  "badgeY": 130,
+  "capY": 700,
+  "cta": {
+    "save": "",
+    "comment": "Sen balığını nasıl yiyorsun?\nYorumlarda paylaş",
+    "share": "Balık sevmeyen birine gönder."
   },
-  {
-   "type": "photo",
-   "img": "img/02-firin.jpg",
-   "lines": [
-    "Amerikan Kalp Derneği (AHA) haftada 2 porsiyon balığı, kızartma yerine ızgara, fırın ya da haşlamayı öneriyor."
-   ],
-   "source": "Kaynak: Amerikan Kalp Derneği (AHA)"
-  },
-  {
-   "type": "photo",
-   "img": "img/03-yagli-baliklar.jpg",
-   "lines": [
-    "1 porsiyon ≈ 100 g pişmiş balık. Uskumru, sardalya (bizde hamsi) gibi yağlı balıklar."
-   ],
-   "source": "Kaynak: AHA · hamsi: yerel örnek"
-  },
-  {
-   "type": "photo",
-   "img": "img/04-tabak.jpg",
-   "lines": [
-    "Balık (ve içindeki omega-3) kalp-damar sağlığıyla ilişkili."
-   ],
-   "source": "Kaynak: AHA · NIH ODS"
-  },
-  {
-   "type": "photo",
-   "img": "img/05-ceviz-keten.jpg",
-   "lines": [
-    "Ceviz, keten tohumu gibi bitkisel kaynaklardan omega-3 alabilirsin; ama balığın yerini tam tutmaz."
-   ],
-   "source": "Kaynak: NIH ODS"
-  },
-  {
-   "type": "photo",
-   "img": "img/06-takviye.jpg",
-   "lines": [
-    "Balık yağı takviyesinin sağlıklı kişilerde kalp hastalığını önleme yararı kanıtlanmadı; doktoruna danış."
-   ],
-   "source": "Kaynak: AHA 2017 · AHA 2019 · Cochrane 2018"
-  }
- ],
- "caption": "Kalbin için haftada 2 kere balık: neden? 🐟 Amerikan Kalp Derneği (AHA), haftada 2 porsiyon balığı ve kızartma yerine ızgara, fırın ya da haşlamayı öneriyor.\n\nBir porsiyon yaklaşık 100 g pişmiş balık; uskumru, sardalya (bizde hamsi) gibi yağlı balıklar iyi örnekler. Balık yemek kalp-damar sağlığıyla ilişkili; omega-3 (EPA ve DHA) bu balıklardaki önemli içeriklerden. Balık yemiyorsan ceviz ve keten tohumu bitkisel omega-3 (ALA) verir ama vücut bunu EPA ve DHA'ya çok az çeviriyor; balığın yerini tam tutmuyor.\n\nBalık yağı takviyesinin sağlıklı kişilerde kalp hastalığını önleme yararı kanıtlanmadı. Bazı durumlarda (ör. kalp hastalığı, yüksek trigliserit) doktor önerebilir; kendi kendine başlama.\n\nSen balığını nasıl yiyorsun? Kızartılmış mı, ızgara mı, fırında mı yoksa haşlama mı? Yorumlarda paylaş 👇",
- "sources": [
-  "AHA, Fish and omega-3 fatty acids: https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/fish-and-omega-3-fatty-acids",
-  "Siscovick DS ve ark. AHA bilimsel görüş, omega-3 takviyesi ve kalp hastalığı. Circulation 2017: https://www.ahajournals.org/doi/10.1161/cir.0000000000000482",
-  "Skulas-Ray AC ve ark. AHA bilimsel görüş, reçeteli omega-3 ve trigliserit. Circulation 2019: https://www.ahajournals.org/doi/pdf/10.1161/CIR.0000000000000709",
-  "Abdelhamid AS ve ark. Cochrane 2018 (79 çalışma, 112.059 kişi): https://www.cochrane.org/news/new-cochrane-health-evidence-challenges-belief-omega-3-supplements-reduce-risk-heart-disease",
-  "NIH Office of Dietary Supplements, Omega-3 Fatty Acids (tüketici): https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/"
- ],
- "hashtags": [
-  "#glikozgünlüğüm",
-  "#omega3",
-  "#sağlıklıbeslenme",
-  "#kalpsağlığı",
-  "#longevity"
- ],
- "notes": "Hazırlık dokümanı madde 8 (3. sürüm). Sessiz Reels. \"Bizde hamsi\" yerel örnek, AHA'ya atfedilmiyor. Omega-3 ile kalp sağlığı ilişkisi balık yemeyle ilişkili olarak verildi. Görseller: gerçek görsellerle değiştirilecek (şu an önizleme yer tutucusu).",
- "theme": "krem",
- "capSize": 58,
- "ctaSize": 46,
- "kenBurns": true,
- "captionDisclaimer": false,
- "pillY": 290,
- "badgeY": 130,
- "capY": 700,
- "cta": {
-  "save": "",
-  "comment": "Sen balığını nasıl yiyorsun?\nYorumlarda paylaş",
-  "share": "Balık sevmeyen birine gönder."
- },
- "srcSize": 28
+  "srcSize": 28
 }
