@@ -14,11 +14,11 @@
     {
       "type": "photo",
       "img": "img/m1.jpg",
-      "keyword": "Stresli hissediyor musun?",
+      "keyword": "Stresli mi hissediyorsun?",
       "hook": true,
       "lines": [
         {
-          "text": "Stresli hissediyor musun?",
+          "text": "Stresli mi hissediyorsun?",
           "nocap": true
         }
       ]
@@ -27,31 +27,29 @@
       "type": "photo",
       "img": "img/m2.jpg",
       "lines": [
-        "104 çalışmanın (yaklaşık 9.600 kişi) analizinde müzik dinlemek, hem vücuttaki stres belirtilerinde hem hissedilen kaygıda azalmayla ilişkili bulundu."
+        "Yaklaşık 9.600 kişiyle yapılan çalışmanın analizinde müzik, hem vücuttaki stres belirtilerinde hem hissedilen kaygıda azalmayla ilişkili bulundu."
       ],
       "source": "Kaynak: de Witte ve ark., 2020"
     },
     {
       "type": "photo",
-      "img": "img/m4.jpg",
+      "img": "img/m3.jpg",
       "lines": [
-        "Koro şarkıcılarında şarkı söylemek olumlu duyguyu artırdı, olumsuz duyguyu azalttı."
+        "Çalışmanın büyük çoğunluğu, kişilerin tek başına müzik dinlediği seanslardı."
       ],
-      "source": "Kaynak: Kreutz ve ark., 2004 (31 kişi)",
-      "capY": 1500
+      "source": "Kaynak: de Witte ve ark., 2020"
     },
     {
       "type": "photo",
       "img": "img/m5.jpg",
       "lines": [
-        "Bugün bir şarkıyı sonuna kadar dinle. İstersen eşlik et."
+        "Bugün sevdiğin bir müziği sonuna kadar dinle. İstersen eşlik de et 😊"
       ]
     }
   ],
-  "caption": "Müzik stresi gerçekten azaltır mı? 🎵 Müzik dinlemek ve şarkı söylemek hakkında araştırmalar ne diyor?\n\n104 çalışmanın birleştirildiği bir analizde (yaklaşık 9.600 kişi), müzik hem vücuttaki stres belirtilerinde hem hissedilen kaygıda azalmayla ilişkili bulundu. Ancak sağlıklı kişilerde stres sonrası toparlanmayı inceleyen 2022 tarihli bir analizde anlamlı etki bulunmadı. Yani \"stresi yok eder\" demek doğru olmaz; ama bedava ve denemesi kolay bir araç.\n\nŞarkı söylemek için kanıt daha sınırlı: 31 koro üyesiyle yapılan bir çalışmada şarkı söylemek olumlu duyguyu artırdı, olumsuz duyguyu azalttı.\n\nBugünün ödevi: sevdiğin bir şarkıyı sonuna kadar dinle, istersen eşlik et.\n\n💾 Kaydet: stresli bir günde açmak için · 💬 Seni sakinleştiren şarkı hangisi? Yorumlarda buluşalım · 📤 Stresli bir arkadaşına gönder",
+  "caption": "Müzik dinlemek stresi gerçekten azaltır mı? 🎵 Araştırmalar ne diyor?\n\n104 çalışmanın birleştirildiği bir analizde (yaklaşık 9.600 kişi), müzik hem vücuttaki stres belirtilerinde hem hissedilen kaygıda azalmayla ilişkili bulundu; müdahalelerin büyük çoğunluğu kişilerin tek başına müzik dinlediği seanslardı. Ancak sağlıklı kişilerde stres sonrası toparlanmayı inceleyen 2022 tarihli bir analizde anlamlı etki bulunmadı. Yani \"stresi yok eder\" demek doğru olmaz; ama bedava ve denemesi kolay bir araç.\n\nBugünün ödevi: sevdiğin bir müziği sonuna kadar dinle, istersen eşlik de et 😊\n\n💾 Kaydet: stresli bir günde açmak için · 💬 Seni sakinleştiren şarkı hangisi? Yorumlarda buluşalım · 📤 Stresli bir arkadaşına gönder",
   "sources": [
     "de Witte M ve ark. Effects of music interventions on stress-related outcomes: a systematic review and two meta-analyses. Health Psychol Rev 2020;14(2):294-324 (104 RKÇ, 9.617 katılımcı; fizyolojik d=0,38, psikolojik d=0,55; https://pubmed.ncbi.nlm.nih.gov/31167611/)",
-    "Kreutz G ve ark. Effects of choir singing or listening on secretory immunoglobulin A, cortisol, and emotional state. J Behav Med 2004;27(6):623-35 (31 amatör koro üyesi; https://pubmed.ncbi.nlm.nih.gov/15669447/)",
     "Music listening and stress recovery in healthy individuals: a systematic review with meta-analysis. PLOS ONE 2022;17(6):e0270031 (g=0,15, anlamlı değil; https://pmc.ncbi.nlm.nih.gov/articles/PMC9205498)"
   ],
   "hashtags": [
@@ -61,7 +59,7 @@
     "#sağlıklıyaşam",
     "#longevity"
   ],
-  "notes": "Hazırlık dokümanı madde 12 (sessiz Reels). Kortizol iddiası bilerek yok (Kreutz 2004'te kortizol şarkıda değişmedi, dinlemede düştü). Şarkı için yalnızca duygu durumu dili. Kaynak satırları 033 gibi ekranda. Görseller: RunPod FLUX.1-dev (Canva kotası doldu), 5 görsel; kurmaca kişiler, gerçek kişi yok. 2026-12-02 (Muharrem): 'Etki küçük-orta düzeyde...' cümlesi videodan ve açıklamadan çıkarıldı; CTA yorum: 'Yorumlarda buluşalım'.",
+  "notes": "Hazırlık dokümanı madde 12 (sessiz Reels). Kortizol iddiası bilerek yok (Kreutz 2004'te kortizol şarkıda değişmedi, dinlemede düştü). Şarkı için yalnızca duygu durumu dili. Kaynak satırları 033 gibi ekranda. Görseller: RunPod FLUX.1-dev (Canva kotası doldu), 5 görsel; kurmaca kişiler, gerçek kişi yok. 2026-12-02 (Muharrem): 'Etki küçük-orta düzeyde...' cümlesi videodan ve açıklamadan çıkarıldı; CTA yorum: 'Yorumlarda buluşalım'. 2026-12-02 (Muharrem, 2. düzeltme): koro/şarkı söylemek tamamen çıkarıldı (Kreutz 2004 kaldırıldı), müzik dinleme öne alındı; 4 sahne + kapanış kartı; 'büyük çoğunluğu tek başına dinleme' dayanağı: UvA haber notu (de Witte 2020 müdahalelerinin çoğu bireysel dinleme seansı), makale tablosundan doğrulanmadı.",
   "theme": "krem",
   "capSize": 58,
   "ctaSize": 46,
