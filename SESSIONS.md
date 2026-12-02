@@ -84,3 +84,4 @@
 - 2026-12-02: 034 müzik ve stres sessiz Reels (hazırlık maddesi 12) — Canva kotası dolduğu için 5 görsel RunPod RTX 4090 + FLUX.1-dev ile üretildi (RTX PRO 4500 stoksuzdu; ≈12 dk, ≈$0,2; pod silindi); sahne metinleri onaylı taslakla aynı, kaynak etiketleri 033 gibi ekranda, kortizol iddiası bilerek yok.
 - 2026-12-02: 034 düzeltme (Muharrem): "Etki küçük-orta düzeyde..." sahnesi videodan ve açıklamadan çıkarıldı (26,7 sn), CTA yorum satırı "Yorumlarda buluşalım".
 - 2026-12-02: 034 ikinci düzeltme (Muharrem): koro/şarkı söylemek (Kreutz 2004) tamamen çıkarıldı, akış müzik dinleme etrafında yeniden yazıldı (kanca, 9.600 kişilik analiz, tek başına dinleme, bugünün ödevi); 26,8 sn. Kaynak: de Witte 2020 + PLOS ONE 2022 (açıklamada).
+- 2026-12-02: 034 açıklama metni Muharrem sürümüyle güncellendi.
