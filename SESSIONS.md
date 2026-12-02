@@ -80,3 +80,5 @@
 - 2026-12-01: 033 omega-3 balık Reels — görseller Canva generate-image ile üretildi (Muharrem indirip canva klasörüne koydu; sandbox Canva indirmesi engelli), iki takviye ekranı tek sahnede birleşti, üst başlıklar kaldırıldı.
 - 2026-12-01: 033 metin düzeltmeleri (Muharrem): sahne 1 "...balık ye.", "yakından ilişkili", takviye cümlesi "net bir kanıt bulunmadığından... mutlaka doktoruna danış"; açıklama videodan farklı yeniden yazıldı, CTA aynı; süre 41,2 sn.
 - 2026-12-01: 033 açıklama Muharrem metniyle güncellendi.
+
+- 2026-12-02: 034 müzik ve stres sessiz Reels (hazırlık maddesi 12) — Canva kotası dolduğu için 5 görsel RunPod RTX 4090 + FLUX.1-dev ile üretildi (RTX PRO 4500 stoksuzdu; ≈12 dk, ≈$0,2; pod silindi); sahne metinleri onaylı taslakla aynı, kaynak etiketleri 033 gibi ekranda, kortizol iddiası bilerek yok.
