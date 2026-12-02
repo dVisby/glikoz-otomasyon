@@ -33,13 +33,6 @@
     },
     {
       "type": "photo",
-      "img": "img/m3.jpg",
-      "lines": [
-        "Etki küçük-orta düzeyde ve her çalışmada aynı çıkmadı."
-      ]
-    },
-    {
-      "type": "photo",
       "img": "img/m4.jpg",
       "lines": [
         "Koro şarkıcılarında şarkı söylemek olumlu duyguyu artırdı, olumsuz duyguyu azalttı."
@@ -55,7 +48,7 @@
       ]
     }
   ],
-  "caption": "Müzik stresi gerçekten azaltır mı? 🎵 Müzik dinlemek ve şarkı söylemek hakkında araştırmalar ne diyor?\n\n104 çalışmanın birleştirildiği bir analizde (yaklaşık 9.600 kişi), müzik hem vücuttaki stres belirtilerinde hem hissedilen kaygıda azalmayla ilişkili bulundu. Etki küçük-orta düzeyde ve her çalışmada aynı çıkmadı; sağlıklı kişilerde stres sonrası toparlanmayı inceleyen 2022 tarihli bir analizde anlamlı etki bulunmadı. Yani \"stresi yok eder\" demek doğru olmaz; ama bedava ve denemesi kolay bir araç.\n\nŞarkı söylemek için kanıt daha sınırlı: 31 koro üyesiyle yapılan bir çalışmada şarkı söylemek olumlu duyguyu artırdı, olumsuz duyguyu azalttı.\n\nBugünün ödevi: sevdiğin bir şarkıyı sonuna kadar dinle, istersen eşlik et.\n\n💾 Kaydet: stresli bir günde açmak için · 💬 Seni sakinleştiren şarkı hangisi? · 📤 Stresli bir arkadaşına gönder",
+  "caption": "Müzik stresi gerçekten azaltır mı? 🎵 Müzik dinlemek ve şarkı söylemek hakkında araştırmalar ne diyor?\n\n104 çalışmanın birleştirildiği bir analizde (yaklaşık 9.600 kişi), müzik hem vücuttaki stres belirtilerinde hem hissedilen kaygıda azalmayla ilişkili bulundu. Ancak sağlıklı kişilerde stres sonrası toparlanmayı inceleyen 2022 tarihli bir analizde anlamlı etki bulunmadı. Yani \"stresi yok eder\" demek doğru olmaz; ama bedava ve denemesi kolay bir araç.\n\nŞarkı söylemek için kanıt daha sınırlı: 31 koro üyesiyle yapılan bir çalışmada şarkı söylemek olumlu duyguyu artırdı, olumsuz duyguyu azalttı.\n\nBugünün ödevi: sevdiğin bir şarkıyı sonuna kadar dinle, istersen eşlik et.\n\n💾 Kaydet: stresli bir günde açmak için · 💬 Seni sakinleştiren şarkı hangisi? Yorumlarda buluşalım · 📤 Stresli bir arkadaşına gönder",
   "sources": [
     "de Witte M ve ark. Effects of music interventions on stress-related outcomes: a systematic review and two meta-analyses. Health Psychol Rev 2020;14(2):294-324 (104 RKÇ, 9.617 katılımcı; fizyolojik d=0,38, psikolojik d=0,55; https://pubmed.ncbi.nlm.nih.gov/31167611/)",
     "Kreutz G ve ark. Effects of choir singing or listening on secretory immunoglobulin A, cortisol, and emotional state. J Behav Med 2004;27(6):623-35 (31 amatör koro üyesi; https://pubmed.ncbi.nlm.nih.gov/15669447/)",
@@ -68,7 +61,7 @@
     "#sağlıklıyaşam",
     "#longevity"
   ],
-  "notes": "Hazırlık dokümanı madde 12 (sessiz Reels). Kortizol iddiası bilerek yok (Kreutz 2004'te kortizol şarkıda değişmedi, dinlemede düştü). Şarkı için yalnızca duygu durumu dili. Kaynak satırları 033 gibi ekranda. Görseller: RunPod FLUX.1-dev (Canva kotası doldu), 5 görsel; kurmaca kişiler, gerçek kişi yok.",
+  "notes": "Hazırlık dokümanı madde 12 (sessiz Reels). Kortizol iddiası bilerek yok (Kreutz 2004'te kortizol şarkıda değişmedi, dinlemede düştü). Şarkı için yalnızca duygu durumu dili. Kaynak satırları 033 gibi ekranda. Görseller: RunPod FLUX.1-dev (Canva kotası doldu), 5 görsel; kurmaca kişiler, gerçek kişi yok. 2026-12-02 (Muharrem): 'Etki küçük-orta düzeyde...' cümlesi videodan ve açıklamadan çıkarıldı; CTA yorum: 'Yorumlarda buluşalım'.",
   "theme": "krem",
   "capSize": 58,
   "ctaSize": 46,
@@ -80,7 +73,7 @@
   "srcSize": 28,
   "cta": {
     "save": "",
-    "comment": "Seni sakinleştiren şarkı hangisi?\nYorumlarda paylaş",
+    "comment": "Seni sakinleştiren şarkı hangisi?\nYorumlarda buluşalım",
     "share": "Stresli bir arkadaşına gönder."
   }
 }
