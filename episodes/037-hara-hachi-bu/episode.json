@@ -1,0 +1,97 @@
+{
+  "id": "037",
+  "slug": "hara-hachi-bu",
+  "title": "Hara hachi bu: %80 doyunca bırak",
+  "coverTitle": "Miden %80 doluyken",
+  "coverSub": "yemeyi bırak",
+  "coverImg": "img/sofra.jpg",
+  "date": "2026-12-03",
+  "scenes": [
+    {
+      "type": "photo",
+      "img": "img/sofra.jpg",
+      "keyword": "Miden %80 doluyken",
+      "lines": [
+        {
+          "text": "Miden %80 doluyken yemeyi bırak",
+          "nocap": true
+        }
+      ],
+      "hook": true,
+      "keywordSub": "yemeyi bırak"
+    },
+    {
+      "type": "photo",
+      "img": "img/okinawa.jpg",
+      "keyword": "HARA HACHI BU",
+      "lines": [
+        "Japonya'nın Okinawa adalarından bir yemek alışkanlığı"
+      ],
+      "source": "Kaynak: NIH Catalyst 2024 · National Geographic"
+    },
+    {
+      "type": "photo",
+      "img": "img/cubuk.jpg",
+      "keyword": "1",
+      "lines": [
+        "Yavaş yavaş ye, her lokmadan sonra kısa bir es ver, bekle."
+      ]
+    },
+    {
+      "type": "photo",
+      "img": "img/kase.jpg",
+      "keyword": "2",
+      "lines": [
+        "%80 doyduğunu hissettiğinde dur: rahatsın, tıka basa doymadın ama yeterince toksun."
+      ]
+    },
+    {
+      "type": "photo",
+      "img": "img/cay.jpg",
+      "keyword": "3",
+      "lines": [
+        "10–15 dakika bekle. Hâlâ açsan biraz daha yemeye devam et."
+      ]
+    },
+    {
+      "type": "photo",
+      "img": "img/masa.jpg",
+      "keyword": "Neden işe yarayabilir?",
+      "lines": [
+        "Tokluk sinyali 15-30 dakikada beyne ulaşıyor."
+      ],
+      "source": "Kaynak: Kokkinos ve ark., 2010"
+    }
+  ],
+  "caption": "%80 doluyken bırakmak ne demek? 🍚 Hara hachi bu, Okinawa'da yemeğe başlamadan önce söylenen \"karnın %80'i dolunca dur\" öğretisi.\n\nTokluk sinyalinin beyne ulaşması 15–30 dakika sürebiliyor; yavaş yiyip %80'de durmak, bu gecikmeyi hesaba katmanın bir yolu. Bu bir davranış alışkanlığı; ömrü uzattığı kanıtlanmış bir yöntem değil. Hamilelik ya da yeme bozukluğu geçmişi varsa uygun değil.\n\n💾 Kaydet · 💬 Genelde %100 mü %80 mi yersin? · 📤 Hep fazla yiyen birine gönder",
+  "sources": [
+    "NIH Catalyst 2024, Eat less, age better (hara hachi bu; CALERIE): https://irp.nih.gov/catalyst/32/1/eat-less-age-better",
+    "National Geographic, Okinawa mutfağı (Willcox): https://nationalgeographic.com/science/article/okinawa-diet-benefits-blue-zones",
+    "Kokkinos A ve ark. J Clin Endocrinol Metab 2010;95(1):333-337 (5 dk ve 30 dk öğün; PYY, GLP-1)"
+  ],
+  "hashtags": [
+    "#glikozgünlüğüm",
+    "#longevity",
+    "#bilinçliyemek",
+    "#sağlıklıyaşlanma",
+    "#wellness"
+  ],
+  "notes": "Hazırlık maddesi 16; infografik (035, onaylı) metninden sessiz Reels. 2. sahne 'Japonya'nın Okinawa adalarından' (Muharrem). Kapanış: 'Sen sofradan tamamen doymuş olarak mı kalkıyorsun?' + 'Yorumlarda paylaş 👇', gönder ikonu yok; caption 💬 sorusu değişmedi. 6 Canva görseli (AI üretimi), Muharrem indirdi. Mavi Bölgeler ifadesi bilerek yok.",
+  "theme": "krem",
+  "capSize": 58,
+  "ctaSize": 50,
+  "kenBurns": true,
+  "captionDisclaimer": false,
+  "pillY": 290,
+  "badgeY": 130,
+  "capY": 600,
+  "srcSize": 28,
+  "cta": {
+    "save": "",
+    "comment": "Sen sofradan tamamen doymuş olarak mı kalkıyorsun?",
+    "share": "Yorumlarda paylaş 👇"
+  },
+  "ctaNoIcon": [
+    "share"
+  ]
+}
