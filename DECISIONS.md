@@ -56,3 +56,4 @@
 - 2026-11-29: Motor: sahnede `capY` (altyazı yüksekliğini o sahne için değiştirir; ana nesne boş bölgeyi kapatıyorsa) ve CTA metinlerinde `\n` ile zorunlu satır kırma (ör. soru + altında 'Yorumlarda paylaş'). 029 v2'de kullanıldı.
 - 2026-11-30: Kısa CTA metinleri (≈≤28 karakter satır) kapanış kartında taşmayı önler; ctaSize yalnız Kaydet satırı yokken kullanılmalı. Stok fotoğraf: kullanıcı indirir, Pexels kredileri episode.json notes içinde.
 - 2026-11-30: Kapanış kartı için `endcard {title, action, ask}` eklendi (sola dayalı 3 satır, aynı boyut); 032b diş eti Reels: yalnız kanca hapı kalır, pillY 430, tıbbi not caption'da (Muharrem yazacak).
+- 2026-12-03: `ctaNoIcon` eklendi: kapanış kartında seçilen satırın ikonu gizlenir, yazı kalır (036: gönder ikonu kaldırıldı).

@@ -75,19 +75,6 @@
       ],
       "source": "Kaynak: TürKomp, yenilebilir 100 g",
       "keywordSub": "En şekerlisi!"
-    },
-    {
-      "type": "photo",
-      "img": "img/kis.jpg",
-      "keyword": "Kaynak",
-      "keywordSub": "TürKomp Ulusal Gıda Kompozisyon Veri Tabanı",
-      "lines": [
-        {
-          "text": "Kaynak: TürKomp Ulusal Gıda Kompozisyon Veri Tabanı",
-          "nocap": true
-        }
-      ],
-      "source": "Yenilebilir 100 g · çeşide göre değişir"
     }
   ],
   "caption": "Kış meyvelerinden hangisi en şekerli? 🍊 Türkiye'nin ulusal gıda veri tabanı TürKomp'a göre en az şekerli olan mandalina (%5,2) ve portakal (%6,2); en şekerlisi Trabzon hurması (%12,3).\n\nElma %7,8, ayva yaklaşık %8, nar %8,3 şeker içeriyor. Lifte ise nar öne çıkıyor: taneleri çekirdekleriyle birlikte %10'un üzerinde lif taşıyor. Meyvenin şekeri lifiyle birlikte gelir; suyunu sıkınca lif geride kalır.\n\nSen bu meyvelerden hangisini çok seviyorsun? 👇\n\n💾 Kaydet, markette aç · 📤 Trabzon hurması sevenlere gönder",
@@ -115,5 +102,8 @@
     "save": "",
     "comment": "Sen bu meyvelerden\nhangisini çok seviyorsun?",
     "share": "Yorumlarda paylaş 👇"
-  }
+  },
+  "ctaNoIcon": [
+    "share"
+  ]
 }
