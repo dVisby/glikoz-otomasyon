@@ -1,0 +1,119 @@
+{
+  "id": "036",
+  "slug": "kis-meyveleri",
+  "title": "Kış meyvelerinden hangisi en şekerli?",
+  "coverTitle": "Kış meyvelerinden",
+  "coverSub": "hangisi en şekerli?",
+  "coverImg": "img/kis.jpg",
+  "date": "2026-12-03",
+  "scenes": [
+    {
+      "type": "photo",
+      "img": "img/kis.jpg",
+      "keyword": "Kış meyvelerinden",
+      "keywordSub": "hangisi en şekerli?",
+      "hook": true,
+      "lines": [
+        {
+          "text": "Kış meyvelerinden hangisi en şekerli?",
+          "nocap": true
+        }
+      ]
+    },
+    {
+      "type": "photo",
+      "img": "img/mandalina.jpg",
+      "keyword": "Mandalina",
+      "lines": [
+        "%5,2 şeker · %1,5 lif"
+      ],
+      "source": "Kaynak: TürKomp, yenilebilir 100 g"
+    },
+    {
+      "type": "photo",
+      "img": "img/portakal.jpg",
+      "keyword": "Portakal",
+      "lines": [
+        "%6,2 şeker · %1,7 lif"
+      ],
+      "source": "Kaynak: TürKomp, yenilebilir 100 g"
+    },
+    {
+      "type": "photo",
+      "img": "img/elma.jpg",
+      "keyword": "Elma",
+      "lines": [
+        "%7,8 şeker · %1,8 lif"
+      ],
+      "source": "Kaynak: TürKomp, yenilebilir 100 g"
+    },
+    {
+      "type": "photo",
+      "img": "img/ayva.jpg",
+      "keyword": "Ayva",
+      "lines": [
+        "≈ %8 şeker · %3,2 lif"
+      ],
+      "source": "Kaynak: TürKomp, yenilebilir 100 g"
+    },
+    {
+      "type": "photo",
+      "img": "img/nar.jpg",
+      "keyword": "Nar",
+      "lines": [
+        "%8,3 şeker · %10,2 lif"
+      ],
+      "source": "Kaynak: TürKomp, yenilebilir 100 g",
+      "keywordSub": "Lifte birinci!"
+    },
+    {
+      "type": "photo",
+      "img": "img/trabzon.jpg",
+      "keyword": "Trabzon hurması",
+      "lines": [
+        "%12,3 şeker · %3,3 lif"
+      ],
+      "source": "Kaynak: TürKomp, yenilebilir 100 g",
+      "keywordSub": "En şekerlisi!"
+    },
+    {
+      "type": "photo",
+      "img": "img/kis.jpg",
+      "keyword": "Kaynak",
+      "keywordSub": "TürKomp Ulusal Gıda Kompozisyon Veri Tabanı",
+      "lines": [
+        {
+          "text": "Kaynak: TürKomp Ulusal Gıda Kompozisyon Veri Tabanı",
+          "nocap": true
+        }
+      ],
+      "source": "Yenilebilir 100 g · çeşide göre değişir"
+    }
+  ],
+  "caption": "Kış meyvelerinden hangisi en şekerli? 🍊 Türkiye'nin ulusal gıda veri tabanı TürKomp'a göre en az şekerli olan mandalina (%5,2) ve portakal (%6,2); en şekerlisi Trabzon hurması (%12,3).\n\nElma %7,8, ayva yaklaşık %8, nar %8,3 şeker içeriyor. Lifte ise nar öne çıkıyor: taneleri çekirdekleriyle birlikte %10'un üzerinde lif taşıyor. Meyvenin şekeri lifiyle birlikte gelir; suyunu sıkınca lif geride kalır.\n\nSen bu meyvelerden hangisini çok seviyorsun? 👇\n\n💾 Kaydet, markette aç · 📤 Trabzon hurması sevenlere gönder",
+  "sources": [
+    "TürKomp Ulusal Gıda Kompozisyon Veri Tabanı, yenilebilir 100 g; şeker = sakaroz + glukoz + fruktoz toplamı: Mandarin, Ovari Satsuma (2,31+1,40+1,52 g; lif 1,54 g); Portakal, Washington Navel (2,08+2,00+2,15; lif 1,74); Elma, Fuji (1,53+2,12+4,18; lif 1,81); Ayva, Eşme (glukoz 3,26 + fruktoz 4,68, sakaroz ≈0,14; lif 3,23); Nar, Hicaz (0,01+4,21+4,08; lif 10,21, tane + çekirdek); Trabzon hurması, sarı, kararlı (0,02+8,08+4,15; lif 3,34). https://turkomp.tarimorman.gov.tr"
+  ],
+  "hashtags": [
+    "#glikozgünlüğüm",
+    "#kanşekeri",
+    "#kışmeyveleri",
+    "#sağlıklıbeslenme",
+    "#beslenme"
+  ],
+  "notes": "Hazırlık maddesi 18; infografik yerine sessiz Reels (Muharrem 2026-12-03). 'Meyvenin şekeri lifiyle gelir' cümlesi videodan çıkarıldı, seslendirme ve çubuk yok. Görseller Canva generate-image (AI üretimi), Muharrem indirip canva klasörüne koydu. Değerler TürKomp; toplam şeker bizim toplamımız.",
+  "theme": "krem",
+  "capSize": 62,
+  "ctaSize": 50,
+  "kenBurns": true,
+  "captionDisclaimer": false,
+  "pillY": 290,
+  "badgeY": 130,
+  "capY": 560,
+  "srcSize": 28,
+  "cta": {
+    "save": "",
+    "comment": "Sen bu meyvelerden\nhangisini çok seviyorsun?",
+    "share": "Yorumlarda paylaş 👇"
+  }
+}

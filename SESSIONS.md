@@ -85,3 +85,4 @@
 - 2026-12-02: 034 düzeltme (Muharrem): "Etki küçük-orta düzeyde..." sahnesi videodan ve açıklamadan çıkarıldı (26,7 sn), CTA yorum satırı "Yorumlarda buluşalım".
 - 2026-12-02: 034 ikinci düzeltme (Muharrem): koro/şarkı söylemek (Kreutz 2004) tamamen çıkarıldı, akış müzik dinleme etrafında yeniden yazıldı (kanca, 9.600 kişilik analiz, tek başına dinleme, bugünün ödevi); 26,8 sn. Kaynak: de Witte 2020 + PLOS ONE 2022 (açıklamada).
 - 2026-12-02: 034 açıklama metni Muharrem sürümüyle güncellendi.
+- 2026-12-03: 036 kış meyveleri sessiz Reels (hazırlık maddesi 18; infografik yerine Reels istendi). Veriler USDA yerine TürKomp (Satsuma, Washington Navel, Fuji, Eşme, Hicaz, sarı Trabzon hurması); nar suyu çıkarıldı. Seslendirme/çubuk yok, 'lifiyle gelir' cümlesi çıkarıldı. Canva görselleri Muharrem indirdi (sandbox indirmesi engelli); Replicate kredisi yok, RunPod EU-RO-1 stoksuz. Sessiz timing elle (meyve başına 3,5 sn).
