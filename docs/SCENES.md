@@ -55,3 +55,4 @@ Son cümleden 0,9 sn sonra 5,6 sn süren kart eklenir: krem rozet üzerinde anim
 
 **Sahne düzeyi `capY` (2026-11-29):** bir sahne `capY` verirse o sahnenin altyazısı bu yükseklikte çizilir (bölüm `capY`'sini ezer); görselin ana nesnesi bölüm yüksekliğine denk geliyorsa kullanılır. `cta` metinlerinde `\n` zorunlu satır kırar (yalnız `ctaSize` ile birlikte).
 - Bölüm seviyesinde `ctaNoIcon` (dizi, 2026-12-03): kapanış kartında bu satırların ikonunu gizler, yazı kalır (ör. `["share"]` gönder ikonunu kaldırır).
+- `subSize`/`subLeft` (2026-12-04): photo sahnesinde keywordSub satırlarını daha küçük ve sola hizalı (madde listesi) çizer; keywordSub içinde '\n' satır kırar.

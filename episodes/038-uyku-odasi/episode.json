@@ -1,0 +1,113 @@
+{
+  "id": "038",
+  "slug": "uyku-odasi",
+  "title": "Yatak odan kaç derece?",
+  "coverTitle": "Yatak odan",
+  "coverSub": "kaç derece?",
+  "coverImg": "img/oda.jpg",
+  "date": "2026-12-04",
+  "scenes": [
+    {
+      "type": "photo",
+      "img": "img/oda.jpg",
+      "keyword": "Yatak odan kaç derece?",
+      "hook": true,
+      "lines": [
+        {
+          "text": "Yatak odan kaç derece?",
+          "nocap": true
+        }
+      ]
+    },
+    {
+      "type": "photo",
+      "img": "img/kadin.jpg",
+      "lines": [
+        "Uykuya dalarken vücut ısın doğal olarak düşer.",
+        "Serin bir oda bu düşüşe yardım eder."
+      ]
+    },
+    {
+      "type": "photo",
+      "img": "img/termostat.jpg",
+      "lines": [
+        "Uzmanlar uyku için ideal oda sıcaklığının 18 °C civarında olduğunu söylüyor (yaklaşık 15–19 °C)."
+      ],
+      "source": "Kaynak: Sleep Foundation"
+    },
+    {
+      "type": "photo",
+      "img": "img/isik.jpg",
+      "lines": [
+        "Karanlık olması da önemli.",
+        "20 kişilik bir laboratuvar çalışmasında 1 gece orta düzey oda ışığında uyumak, ertesi sabah insülin direncini artırdı."
+      ],
+      "source": "Kaynak: Mason ve ark., PNAS 2022 · 20 kişi"
+    },
+    {
+      "type": "photo",
+      "img": "img/perde.jpg",
+      "keyword": "Bu gece dene:",
+      "keywordSub": "• Termostatı 1–2 derece kıs\n• Perdeyi çek\n• Işıkları ve ekranları kapat",
+      "lines": [
+        {
+          "text": "Bu gece dene: Termostatı 1–2 derece kıs. Perdeyi çek. Işıkları ve ekranları kapat.",
+          "nocap": true
+        }
+      ],
+      "subSize": 58,
+      "subLeft": true
+    },
+    {
+      "type": "photo",
+      "img": "img/cift.jpg",
+      "lines": [
+        "Not: 65 yaş üstünde ideal sıcaklık biraz daha yüksek olabilir (bir çalışmada 20–25 °C).",
+        "Rahat ettiğin sıcaklığı bul."
+      ],
+      "source": "Kaynak: Baniassadi ve ark., 2023 · 50 kişi, 65 yaş üstü"
+    },
+    {
+      "type": "photo",
+      "img": "img/karanlik.jpg",
+      "lines": [
+        {
+          "text": "Kapanış",
+          "nocap": true
+        }
+      ]
+    }
+  ],
+  "caption": "Yatak odası kaç derece olmalı? Uyku kalitesi ve kan şekeri için serin ve karanlık bir odanın neden önemli olduğunu 40 saniyede anlattık. 🌙\n\nUyku uzmanları çoğunlukla 18 °C civarını öneriyor. Karanlık da önemli: Bir çalışmada tek gece oda ışığında uyumak, ertesi sabah insülin direncini artırdı.\n\nBu gece termostatı 1–2 derece kıs, perdeyi çek, ışıkları kapat. 🌿\n\n💬 Sen serin ve karanlık bir odada mı uyuyorsun? · 💾 Kaydet · 📤 Geç yatan arkadaşına gönder",
+  "sources": [
+    "Sleep Foundation, Best temperature for sleep: https://www.sleepfoundation.org/bedroom-environment/best-temperature-for-sleep",
+    "Mason IC ve ark., Light exposure during sleep impairs cardiometabolic function, PNAS 2022;119(12):e2113290119 (20 kişi; 100 lüks vs 3 lüks, tek gece)",
+    "Baniassadi A ve ark., Nighttime ambient temperature and sleep in community-dwelling older adults, Sci Total Environ 2023;899:165623 (65 yaş üstü 50 kişi)"
+  ],
+  "hashtags": [
+    "#glikozgünlüğüm",
+    "#uykukalitesi",
+    "#kanşekeri",
+    "#insülindirenci",
+    "#sağlıklıyaşam"
+  ],
+  "notes": "Hazırlık maddesi 10 (onaylı metin, 2026-12-04). Sessiz Reels, 7 Canva görseli (AI üretimi). Muharrem: yazılar ortanın biraz altında, görseli kapatmayacak şekilde -> pillY/capY ~1080-1220, sadece hook ve 'Bu gece dene' hapı. Sahne 4: onaylı metindeki 'loş oda ışığı' çalışmadaki 100 lükse uymadığı için 'orta düzey oda ışığı' yapıldı (loş = 3 lüks kontrol koşulu).",
+  "theme": "krem",
+  "capSize": 50,
+  "ctaSize": 50,
+  "kenBurns": true,
+  "captionDisclaimer": false,
+  "pillY": 1060,
+  "badgeY": 130,
+  "capY": 1230,
+  "srcY": 1440,
+  "srcSize": 26,
+  "cta": {
+    "save": "",
+    "comment": "Sen serin ve karanlık bir odada mı uyuyorsun?",
+    "share": "Yorumlarda paylaş 👇"
+  },
+  "ctaNoIcon": [
+    "share"
+  ]
+}

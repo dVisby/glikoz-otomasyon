@@ -500,11 +500,12 @@ function photoOverlay(s, lt) {   // gradients + logo badge + keyword pill + sour
       ctx.save(); ctx.globalAlpha *= k; ctx.translate(540, y); ctx.scale(.88 + .12 * k, .88 + .12 * k); ctx.translate(-540, -y);
       ctx.shadowColor = 'rgba(0,0,0,.28)'; ctx.shadowBlur = 34; ctx.shadowOffsetY = 10;
       if (s.keywordSub) {   // optional continuation lines under the keyword, same font size, inside the same pill (grows downward)
-        const sub = wrapLines(UP(s.keywordSub), f, 900), lh = Math.round(fs * 1.22);
-        const ww = Math.max(w, ...sub.map(l => measure(l, f, SP) + 90)), top = y - ph / 2, hh = ph + sub.length * lh;
+        const sfz = s.subSize || fs, sf = s.subSize ? `${PW - 100} ${sfz}px Sans` : f, left = !!s.subLeft;   // s.subSize: smaller continuation lines; s.subLeft: left-aligned list (bullets)
+        const sub = UP(s.keywordSub).split('\n').flatMap(x => wrapLines(x, sf, 900)), lh = Math.round(sfz * 1.3);
+        const ww = Math.max(w, ...sub.map(l => measure(l, sf, SP) + 110)), top = y - ph / 2, hh = ph + sub.length * lh + (s.subSize ? 20 : 0);
         ctx.fillStyle = '#FFFFFF'; roundRect(540 - ww / 2, top, ww, hh, 34); ctx.fill(); ctx.shadowBlur = 0; ctx.shadowOffsetY = 0; ctx.shadowColor = "transparent";
-        text(str, 540, y + fs * .36, { font: f, color: PC || (s.red ? C.red : C.gold), align: 'center', spacing: SP });
-        sub.forEach((l, i) => text(l, 540, y + fs * .36 + (i + 1) * lh, { font: f, color: PC || (s.red ? C.red : C.gold), align: 'center', spacing: SP }));
+        text(str, left ? 540 - ww / 2 + 55 : 540, y + fs * .36, { font: f, color: PC || (s.red ? C.red : C.gold), align: left ? 'left' : 'center', spacing: SP });
+        sub.forEach((l, i) => text(l, left ? 540 - ww / 2 + 55 : 540, y + fs * .36 + (i + 1) * lh + (s.subSize ? 12 : 0), { font: sf, color: PC || (s.red ? C.red : C.gold), align: left ? 'left' : 'center', spacing: SP }));
       } else {
       ctx.fillStyle = '#FFFFFF'; roundRect(540 - w / 2, y - ph / 2, w, ph, 34); ctx.fill(); ctx.shadowBlur = 0; ctx.shadowOffsetY = 0; ctx.shadowColor = "transparent";
       text(str, 540, y + fs * .36, { font: f, color: PC || (s.red ? C.red : C.gold), align: 'center', spacing: SP });
