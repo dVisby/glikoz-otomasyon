@@ -89,3 +89,4 @@
 - 2026-12-03: 037 hara hachi bu sessiz Reels (onaylı infografik metninden). Kokkinos 2010 kaynak satırı 6. sahneye eklendi; Mavi Bölgeler ifadesi yok. Görseller Canva, Muharrem indirdi.
 - 2026-12-04: 038 uyku odası sessiz Reels (hazırlık maddesi 10, onaylı metin). Görseller Canva, Muharrem indirdi; önce düşük çözünürlüklü önizlemeyle yerleşim taslağı gösterildi. Sahne 4 'loş oda ışığı' → 'orta düzey oda ışığı' (çalışmada loş = kontrol). Caption '20 saniyede' → '40 saniyede'.
 - 2026-12-04: 038 düzeltme (Muharrem): metinsiz son görsel sahnesi (karanlık oda) çıkarıldı; 42,3 sn.
+- 2026-12-06: 039 kemik sağlığı carousel (hazırlık maddesi 15). Metin düzeltmeleri (pickleball çıktı, 'Yapılan bir çalışmada', son sayfada yalnız paylaş çağrısı). Yazılar ortada (Muharrem). posts.py: photo kartı, logo en üstte, marka adı sabiti.

@@ -58,3 +58,4 @@
 - 2026-11-30: Kapanış kartı için `endcard {title, action, ask}` eklendi (sola dayalı 3 satır, aynı boyut); 032b diş eti Reels: yalnız kanca hapı kalır, pillY 430, tıbbi not caption'da (Muharrem yazacak).
 - 2026-12-03: `ctaNoIcon` eklendi: kapanış kartında seçilen satırın ikonu gizlenir, yazı kalır (036: gönder ikonu kaldırıldı).
 - 2026-12-04: photo sahnesi keywordSub'da '\n' ile satır kırma, `subSize` (devam satırları daha küçük) ve `subLeft` (sola hizalı madde listesi). 038 'Bu gece dene' listesinde kullanıldı.
+- 2026-12-06: Marka değişti: 'Glikoz Günlüğüm' → 'Özenle Sağlıklı Yaşam'. engine/assets/logo.png yeni logo (eskisi logo-glikoz-gunlugum.png). bg.jpg (defterde eski logo) henüz değişmedi; logosuz yeni marka fotoğrafı Canva'da üretildi, indirme/onay bekliyor. Marka hashtag'i belirsiz.

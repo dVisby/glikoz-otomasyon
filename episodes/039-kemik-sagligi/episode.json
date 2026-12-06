@@ -1,0 +1,41 @@
+{
+  "id": "039",
+  "slug": "kemik-sagligi",
+  "title": "30'undan sonra kemiğini ne korur?",
+  "coverTitle": "",
+  "coverSub": "",
+  "date": "",
+  "voice": {
+    "name": "AURA VOX",
+    "voice_id": "jk1pqab9OzEmS07w0u2T",
+    "model": "eleven_v4"
+  },
+  "scenes": [
+    {
+      "type": "statement",
+      "big": "",
+      "label": "",
+      "title": "",
+      "source": "",
+      "lines": [
+        "Açılış cümlesi."
+      ]
+    },
+    {
+      "type": "close",
+      "title": "ARALIKTA KAL",
+      "lines": [
+        "Kapanış cümlesi."
+      ]
+    }
+  ],
+  "caption": "",
+  "sources": [],
+  "hashtags": [
+    "#glikozgünlüğü",
+    "#kanşekeri",
+    "#diyabet",
+    "#sağlıklıbeslenme"
+  ],
+  "notes": ""
+}

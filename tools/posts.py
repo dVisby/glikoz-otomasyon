@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Statik paylaşımlar (tek sayfa infografik + carousel) — marka stilinde 1080x1350 PNG.
+"""Statik paylaşımlar (kind 'photo': tam ekran fotoğraf + ortada beyaz kart) (tek sayfa infografik + carousel) — marka stilinde 1080x1350 PNG.
 Kullanım: python3 tools/posts.py <ep>   (episodes/<ep>/post.json okunur, out/ altına PNG yazar)
 post.json: {"cards":[{"kind":"cover|text|bars|cta", ...}], "footer": "..."}"""
 import asyncio, base64, html, json, sys
@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 FONTS = ROOT / 'engine' / 'fonts'
 BG = base64.b64encode((ROOT / 'engine' / 'assets' / 'bg.jpg').read_bytes()).decode()
 LOGO = base64.b64encode((ROOT / 'engine' / 'assets' / 'logo.png').read_bytes()).decode()
+BRAND = 'Özenle Sağlıklı Yaşam'
 OLIVE, CLAY, CREAM, INK = '#4E5B34', '#D2643F', '#F6F1E4', '#2B2A22'
 
 
@@ -29,7 +30,7 @@ body{width:1080px;height:1350px;font-family:'InterX',sans-serif;color:%(ink)s;po
 .bg{position:absolute;inset:0;background:url(data:image/jpeg;base64,%(bg)s) center/cover;opacity:.35}
 .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(246,241,228,.92),rgba(246,241,228,.97))}
 .wrap{position:absolute;inset:0;padding:84px 78px 110px;display:flex;flex-direction:column}
-.logo{position:absolute;top:44px;right:56px;width:92px;height:92px;border-radius:50%%;background:#fff url(data:image/png;base64,%(logo)s) center/78%% no-repeat;box-shadow:0 4px 18px rgba(0,0,0,.12)}
+.logo{position:absolute;top:44px;right:56px;width:92px;height:92px;border-radius:50%%;background:url(data:image/png;base64,%(logo)s) center/100%% no-repeat;box-shadow:0 4px 18px rgba(0,0,0,.12)}
 h1{font-weight:800;font-size:76px;line-height:1.08;letter-spacing:-1px;color:%(olive)s}
 h2{font-weight:800;font-size:58px;line-height:1.12;color:%(olive)s}
 p{font-weight:500;font-size:42px;line-height:1.38}
@@ -42,7 +43,7 @@ p{font-weight:500;font-size:42px;line-height:1.38}
 
 
 def page(body):
-    return f"<html><head><meta charset='utf-8'><style>{face()}{BASE}</style></head><body><div class='bg'></div><div class='veil'></div><div class='logo'></div>{body}</body></html>"
+    return f"<html><head><meta charset='utf-8'><style>{face()}{BASE}</style></head><body><div class='bg'></div><div class='veil'></div>{body}<div class='logo'></div></body></html>"
 
 
 def fm(x):
@@ -75,9 +76,21 @@ def render_card(c, footer, n, total):
               <div style='display:flex;align-items:center;margin-top:14px'><div style='width:150px;font-size:24px;font-weight:600;color:#6b6a5c'>{e(c['la'])}</div><div style='height:34px;width:{wa}%;background:{OLIVE};border-radius:17px;min-width:8px'></div><div style='margin-left:14px;font-size:30px;font-weight:700'>{fm(a)} g</div></div>
               <div style='display:flex;align-items:center;margin-top:10px'><div style='width:150px;font-size:24px;font-weight:600;color:#6b6a5c'>{e(c['lb'])}</div><div style='height:34px;width:{wb}%;background:{CLAY};border-radius:17px;min-width:8px'></div><div style='margin-left:14px;font-size:30px;font-weight:700;color:{CLAY}'>{fm(bv)} g</div></div></div>"""
         b = f"<div class='wrap'><div style='margin-top:34px'><h2 style='font-size:56px'>{e(c['title'])}</h2><p style='font-size:28px;margin-top:10px;color:#55543f'>{e(c.get('sub',''))}</p></div><div style='margin-top:10px'>{rows}</div>{('<p style=font-size:27px;margin-top:20px;margin-bottom:70px;color:#55543f>'+e(c['foot'])+'</p>') if c.get('foot') else ''}</div>{src}"
+    elif k == 'photo':   # full-bleed photo + one white card around the middle (c.cy = card centre in px, default 760)
+        img = base64.b64encode((Path(c['_dir']) / c['img']).read_bytes()).decode()
+        cy = c.get('cy', 760)
+        t = f"<div style='font-weight:800;font-size:{c.get('tsize', 54)}px;line-height:1.15;color:#111'>{e(c['title'])}</div>" if c.get('title') else ''
+        bd = f"<p style='font-size:{c.get('bsize', 34)}px;line-height:1.36;color:#111;margin-top:{18 if t else 0}px'>{e(c['body'])}</p>" if c.get('body') else ''
+        it = ''.join(f"<li style='margin-top:8px'>{e(x)}</li>" for x in c.get('items', []))
+        it = f"<ul style='font-size:{c.get('bsize', 34)}px;line-height:1.3;color:#111;font-weight:600;margin:{16 if (t or bd) else 0}px 0 0 38px'>{it}</ul>" if it else ''
+        ft = f"<p style='font-size:{c.get('bsize', 34)}px;line-height:1.36;color:#111;font-weight:700;margin-top:20px'>{e(c['foot'])}</p>" if c.get('foot') else ''
+        sc = f"<div style='position:absolute;left:0;right:0;bottom:0;padding:16px 60px 22px;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.55));color:#fff;font-weight:500;font-size:21px;line-height:1.35'>{e(c['source'])}</div>" if c.get('source') else ''
+        b = (f"<div style='position:absolute;inset:0;background:url(data:image/jpeg;base64,{img}) center/cover'></div>"
+             f"<div style='position:absolute;left:64px;right:64px;top:{cy}px;transform:translateY(-50%);background:rgba(255,255,255,.93);border-radius:34px;padding:38px 44px;box-shadow:0 10px 34px rgba(0,0,0,.18)'>{t}{bd}{it}{ft}</div>{sc}")
+        return page(b)
     elif k == 'cta':
         lines = ''.join(f"<div class='card' style='margin-top:24px'><p style='font-size:40px;font-weight:700'>{e(t)}</p></div>" for t in c['items'])
-        b = f"<div class='wrap' style='justify-content:center'><h2 style='font-size:66px'>{e(c['title'])}</h2>{lines}<div class='small' style='margin-top:40px;font-size:28px;font-weight:600;color:{OLIVE}'>Glikoz Günlüğüm</div></div>{src}"
+        b = f"<div class='wrap' style='justify-content:center'><h2 style='font-size:66px'>{e(c['title'])}</h2>{lines}<div class='small' style='margin-top:40px;font-size:28px;font-weight:600;color:{OLIVE}'>{e(BRAND)}</div></div>{src}"
     else:
         raise SystemExit(f'bilinmeyen kart: {k}')
     return page(pager + b)
@@ -92,6 +105,7 @@ async def main(ep):
         b = await p.chromium.launch()
         pg = await b.new_page(viewport={'width': 1080, 'height': 1350})
         for i, c in enumerate(cards, 1):
+            c['_dir'] = str(d)
             await pg.set_content(render_card(c, spec.get('footer', ''), i, len(cards)))
             await pg.wait_for_timeout(300)
             name = 'infografik.png' if len(cards) == 1 else f'kart{i}.png'
