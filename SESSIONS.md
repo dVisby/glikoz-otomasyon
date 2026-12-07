@@ -91,3 +91,4 @@
 - 2026-12-04: 038 düzeltme (Muharrem): metinsiz son görsel sahnesi (karanlık oda) çıkarıldı; 42,3 sn.
 - 2026-12-06: 039 kemik sağlığı carousel (hazırlık maddesi 15). Metin düzeltmeleri (pickleball çıktı, 'Yapılan bir çalışmada', son sayfada yalnız paylaş çağrısı). Yazılar ortada (Muharrem). posts.py: photo kartı, logo en üstte, marka adı sabiti.
 - 2026-12-07: 039 v2: yazı kartları küçültüldü (başlık 44, gövde 28/26 px, dar dolgu) ve her sayfada konusunu kapatmayacak yüksekliğe alındı (Muharrem: yazılar görselin yarısını kapatıyordu).
+- 2026-12-07: 039 v3: 'Ağırlık taşıyan hareket' → 'Kemiğe yük bindiren hareket' (kart 4, Muharrem seçti); kart 9 'Yük taşı' → 'Kemiğe yük bindir'; caption ilk cümlesi de aynı ifadeye çekildi.
