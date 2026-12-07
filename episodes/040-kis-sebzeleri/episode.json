@@ -24,85 +24,85 @@
       "type": "photo",
       "img": "img/pirasa.jpg",
       "keyword": "Pırasa",
-      "keywordSub": "C vitamini: %0,02\nLif: %3,0",
+      "keywordSub": "C vitamini: 22 mg\nLif: 3,0 g",
       "subSize": 54,
       "lines": [
         {
-          "text": "Pırasa. C vitamini %0,02, lif %3,0.",
+          "text": "Pırasa. C vitamini 22 mg, lif 3,0 g.",
           "nocap": true
         }
       ],
-      "source": "TürKomp · çiğ · yenilebilir 100 g (ortalama)"
+      "source": "TürKomp · 100 g çiğ sebzede (ortalama)"
     },
     {
       "type": "photo",
       "img": "img/ispanak.jpg",
       "keyword": "Ispanak",
-      "keywordSub": "C vitamini: %0,04\nLif: %2,3",
+      "keywordSub": "C vitamini: 36 mg\nLif: 2,3 g",
       "subSize": 54,
       "lines": [
         {
-          "text": "Ispanak. C vitamini %0,04, lif %2,3.",
+          "text": "Ispanak. C vitamini 36 mg, lif 2,3 g.",
           "nocap": true
         }
       ],
-      "source": "TürKomp · çiğ · yenilebilir 100 g (ortalama)"
+      "source": "TürKomp · 100 g çiğ sebzede (ortalama)"
     },
     {
       "type": "photo",
       "img": "img/beyaz-lahana.jpg",
       "keyword": "Beyaz lahana",
-      "keywordSub": "C vitamini: %0,04\nLif: %2,1",
+      "keywordSub": "C vitamini: 37 mg\nLif: 2,1 g",
       "subSize": 54,
       "lines": [
         {
-          "text": "Beyaz lahana. C vitamini %0,04, lif %2,1.",
+          "text": "Beyaz lahana. C vitamini 37 mg, lif 2,1 g.",
           "nocap": true
         }
       ],
-      "source": "TürKomp · çiğ · yenilebilir 100 g (ortalama)"
+      "source": "TürKomp · 100 g çiğ sebzede (ortalama)"
     },
     {
       "type": "photo",
       "img": "img/karnabahar.jpg",
       "keyword": "Karnabahar",
-      "keywordSub": "C vitamini: %0,05\nLif: %2,3",
+      "keywordSub": "C vitamini: 45 mg\nLif: 2,3 g",
       "subSize": 54,
       "lines": [
         {
-          "text": "Karnabahar. C vitamini %0,05, lif %2,3.",
+          "text": "Karnabahar. C vitamini 45 mg, lif 2,3 g.",
           "nocap": true
         }
       ],
-      "source": "TürKomp · çiğ · yenilebilir 100 g (ortalama)"
+      "source": "TürKomp · 100 g çiğ sebzede (ortalama)"
     },
     {
       "type": "photo",
       "img": "img/brokoli.jpg",
       "keyword": "Brokoli",
-      "keywordSub": "C vitamini: %0,11\nLif: %3,4",
+      "keywordSub": "C vitamini: 108 mg\nLif: 3,4 g",
       "subSize": 54,
       "lines": [
         {
-          "text": "Brokoli. C vitamini %0,11, lif %3,4.",
+          "text": "Brokoli. C vitamini 108 mg, lif 3,4 g.",
           "nocap": true
         }
       ],
-      "source": "TürKomp · çiğ · yenilebilir 100 g (ortalama)"
+      "source": "TürKomp · 100 g çiğ sebzede (ortalama)"
     },
     {
       "type": "photo",
       "img": "img/bruksel.jpg",
       "keyword": "Brüksel lahanası",
-      "keywordSub": "C vitamini: %0,11\nLif: %4,5",
+      "keywordSub": "C vitamini: 109 mg\nLif: 4,5 g",
       "subSize": 54,
       "lines": [
         {
-          "text": "Brüksel lahanası. C vitamini %0,11, lif %4,5.",
+          "text": "Brüksel lahanası. C vitamini 109 mg, lif 4,5 g.",
           "nocap": true
         }
       ],
-      "source": "TürKomp · çiğ · yenilebilir 100 g (ortalama)"
+      "source": "TürKomp · 100 g çiğ sebzede (ortalama)"
     },
     {
       "type": "photo",
@@ -130,7 +130,7 @@
       ]
     }
   ],
-  "caption": "Kış sebzelerinde ne kadar C vitamini ve lif var? 🥦 Türkiye'nin ulusal gıda veri tabanı TürKomp'a göre 100 gram çiğ Brüksel lahanasında 109 mg, brokolide 108 mg C vitamini var. İkisi de portakalın (45 mg) iki katından fazla.\n\nKarnabahar 45 mg (portakal kadar), beyaz lahana 37 mg, ıspanak 36 mg, pırasa 22 mg C vitamini içeriyor. Lifte Brüksel lahanası (%4,5) açık ara önde, onu brokoli (%3,4) ve pırasa (%3,0) izliyor.\n\nTürkiye Beslenme Rehberi (TÜBER) yetişkinler için günde kadınlarda 95 mg, erkeklerde 110 mg C vitamini ve 25 g lif öneriyor. Yani 100 g çiğ Brüksel lahanası ya da brokoli günlük C vitamini ihtiyacının tamamına yakınını karşılıyor; 100 g Brüksel lahanası günlük lif ihtiyacının yaklaşık %18'ini veriyor.\n\nDeğerler çiğ sebzenin yenilebilir 100 gramı için TürKomp ortalamasıdır; çeşide göre değişir. C vitamini suda ve ısıda azalıyor: bir çalışmada haşlanan brokoli C vitamininin %34'ünü, buharda pişen %22'sini kaybetti. Kısa pişir, az su kullan.\n\n💾 Kaydet, pazarda aç · 💬 Brüksel lahanasını hiç denedin mi? · 📤 \"C vitamini = portakal\" diyen birine gönder",
+  "caption": "Kış sebzelerinde ne kadar C vitamini ve lif var? 🥦 Türkiye'nin ulusal gıda veri tabanı TürKomp'a göre 100 gram çiğ Brüksel lahanasında 109 mg, brokolide 108 mg C vitamini var. İkisi de portakalın (45 mg) iki katından fazla.\n\nKarnabahar 45 mg (portakal kadar), beyaz lahana 37 mg, ıspanak 36 mg, pırasa 22 mg C vitamini içeriyor. Lifte Brüksel lahanası (4,5 g) açık ara önde, onu brokoli (3,4 g) ve pırasa (3,0 g) izliyor.\n\nTürkiye Beslenme Rehberi (TÜBER) yetişkinler için günde kadınlarda 95 mg, erkeklerde 110 mg C vitamini ve 25 g lif öneriyor. Yani 100 g çiğ Brüksel lahanası ya da brokoli günlük C vitamini ihtiyacının tamamına yakınını karşılıyor; 100 g Brüksel lahanası günlük lif ihtiyacının yaklaşık %18'ini veriyor.\n\nDeğerler çiğ sebzenin yenilebilir 100 gramı için TürKomp ortalamasıdır; çeşide göre değişir. C vitamini suda ve ısıda azalıyor: bir çalışmada haşlanan brokoli C vitamininin %34'ünü, buharda pişen %22'sini kaybetti. Kısa pişir, az su kullan.\n\n💾 Kaydet, pazarda aç · 💬 Bu sebzelerden hangisini seviyorsun? · 📤 \"C vitamini = portakal\" diyen birine gönder",
   "sources": [
     "TürKomp Ulusal Gıda Kompozisyon Veri Tabanı, çiğ, yenilebilir 100 g, ortalama: Pırasa (C 22,3 mg; lif 3,01 g), Ispanak (35,7; 2,27), Lahana beyaz baş (37,2; 2,10), Karnabahar (45,3; 2,32), Brokoli (107,6; 3,42), Lahana Brüksel (109,1; 4,50), Portakal Washington Navel (C 45,3). https://turkomp.tarimorman.gov.tr",
     "TÜBER (Türkiye Beslenme Rehberi): C vitamini kadın 95 mg/gün, erkek 110 mg/gün; lif yetişkin 25 g/gün",
@@ -143,7 +143,7 @@
     "#lif",
     "#beslenme"
   ],
-  "notes": "Hazırlık: proje dosyası hazirlik-kis-sebzeleri.md (3. sürüm, Muharrem onaylı 2026-12-07). Sessiz Reels, 036 kış meyveleri kalıbı. Görseller Canva generate-image (AI üretimi), her sebze farklı zeminde (Muharrem isteği). C vitamini ağırlık yüzdesi (mg/100 g → %), Muharrem kararı.",
+  "notes": "Hazırlık: proje dosyası hazirlik-kis-sebzeleri.md (3. sürüm, Muharrem onaylı 2026-12-07). Sessiz Reels, 036 kış meyveleri kalıbı. Görseller Canva generate-image (AI üretimi), her sebze farklı zeminde (Muharrem isteği). C vitamini ağırlık yüzdesi (mg/100 g → %), Muharrem kararı. v2: değerler g/mg (100 g çiğ sebzede), kapanış 'Bu sebzelerden hangisini seviyorsun? Yorumlarda paylaş' (Muharrem 2026-12-07); görseller Canva tasarımından 1080×1920 dışa aktarıldı.",
   "theme": "krem",
   "capSize": 62,
   "ctaSize": 50,
@@ -155,7 +155,7 @@
   "srcSize": 28,
   "cta": {
     "save": "",
-    "comment": "Brüksel lahanasını\nhiç denedin mi?",
+    "comment": "Bu sebzelerden\nhangisini seviyorsun?",
     "share": "Yorumlarda paylaş 👇"
   },
   "ctaNoIcon": [
