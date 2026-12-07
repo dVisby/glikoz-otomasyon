@@ -689,12 +689,13 @@ function drawEndcard(lt) {
   if (!vis.some(r => r.k === 'save')) vis.forEach((r, i) => { r.t = 1.4 + i * .5; });   // no Kaydet pill: rows appear sooner and stay longer
   let uni = 38;   // secondary rows share one font size (the smallest that fits the longest row)
   vis.filter(r => r.k !== 'save').forEach(r => { while (uni > 22 && measure(r.txt, `300 ${uni}px Jost`) > 720) uni--; });
-  let y = bg ? 640 : 1215;   // with the brand photo the rows sit in the empty cream area above the notebook
+  const ctaDY = bg && EP.ctaBgY != null ? EP.ctaBgY - 640 : 0;   // episode.ctaBgY: move the row block on the brand photo (e.g. above the logo)
+  let y = bg ? 640 + ctaDY : 1215;   // with the brand photo the rows sit in the empty cream area above the notebook
   const IX = bg ? 130 : 200, TX = bg ? 190 : 260, WRAP = bg ? 620 : 700;
   if (bg) {   // soft cream panel behind the rows so they read over the leaf shadows
     const pa = easeOut(prog(lt, .9, 1.5));
     ctx.save(); ctx.globalAlpha *= pa * .78; ctx.fillStyle = '#FBF8F2'; ctx.shadowColor = 'rgba(80,70,50,.12)'; ctx.shadowBlur = 30;
-    roundRect(70, 560, 780, EP.ctaNote ? 470 : 400, 34); ctx.fill(); ctx.restore();
+    roundRect(70, 560 + ctaDY, 780, EP.ctaNote ? 470 : 400, 34); ctx.fill(); ctx.restore();
   }
   vis.forEach((r, i) => {
     const a = easeOut(prog(lt, r.t, r.t + .5)), dx = (1 - a) * 20;

@@ -59,3 +59,5 @@
 - 2026-12-03: `ctaNoIcon` eklendi: kapanış kartında seçilen satırın ikonu gizlenir, yazı kalır (036: gönder ikonu kaldırıldı).
 - 2026-12-04: photo sahnesi keywordSub'da '\n' ile satır kırma, `subSize` (devam satırları daha küçük) ve `subLeft` (sola hizalı madde listesi). 038 'Bu gece dene' listesinde kullanıldı.
 - 2026-12-06: Marka değişti: 'Glikoz Günlüğüm' → 'Özenle Sağlıklı Yaşam'. engine/assets/logo.png yeni logo (eskisi logo-glikoz-gunlugum.png). bg.jpg (defterde eski logo) henüz değişmedi; logosuz yeni marka fotoğrafı Canva'da üretildi, indirme/onay bekliyor. Marka hashtag'i belirsiz.
+- 2026-12-07: Reels motoru yeni markaya geçti: engine/logo.js artık Özenle Sağlıklı Yaşam logosu (assets/logo.png'den); engine/bg.js ve assets/bg.jpg kapanış kartı taslağından (logosuz marka fotoğrafı + Özenle logosu, 540×960'tan büyütüldü; tam çözünürlüklü marka fotoğrafı gelince değiştirilecek). Yeni bölüm alanı `ctaBgY`: marka fotoğraflı kapanışta çağrı kutusunun dikey yeri (varsayılan 640; 040'ta 1330, logonun altı).
+- 2026-12-07: 040 kış sebzeleri: tek kategori, 6 ürün kalıbı (Muharrem kararı); her sebze farklı zeminde Canva görseli; C vitamini ağırlık yüzdesi.
