@@ -4,23 +4,26 @@
    "kind": "photo",
    "img": "img/01-kapak.jpg",
    "title": "30'undan sonra kemiğini ne korur?",
-   "tsize": 66,
    "body": "Kaydırmaya devam et →",
-   "cy": 1020
+   "cy": 1110,
+   "tsize": 56,
+   "bsize": 28
   },
   {
    "kind": "photo",
    "img": "img/02-kemik.jpg",
    "title": "Kemik canlıdır",
    "body": "Sürekli yıkılır ve yeniden yapılır. Çoğu insan en yüksek kemik kütlesine 30 yaş civarında ulaşır. Sonrasında kayıp, yapımı biraz geçer.",
-   "source": "Kaynak: Mayo Clinic, Bone health"
+   "source": "Kaynak: Mayo Clinic, Bone health",
+   "cy": 950
   },
   {
    "kind": "photo",
    "img": "img/03-yuruyus.jpg",
    "title": "Bu yüzden 30'lar önemli",
    "body": "Kadınlarda kemik kütlesi menopoza kadar genelde sabit kalır, sonra kayıp hızlanır. Erkeklerde kayıp genelde 50'lerin sonunda başlar ve daha yavaştır. Ama erkeklerde de kemik erimesi görülür.",
-   "source": "Kaynak: Harvard Health, Keeping bones strong"
+   "source": "Kaynak: Harvard Health, Keeping bones strong",
+   "cy": 1010
   },
   {
    "kind": "photo",
@@ -34,16 +37,18 @@
     "Koşu",
     "Tenis gibi raket sporları"
    ],
-   "source": "Kaynak: Mayo Clinic, Bone health"
+   "source": "Kaynak: Mayo Clinic, Bone health",
+   "cy": 1060
   },
   {
    "kind": "photo",
    "img": "img/05-kuvvet.jpg",
    "title": "2 · Kuvvet antrenmanı",
-   "bsize": 31,
    "body": "Yapılan bir çalışmada (LIFTMOR), kemik yoğunluğu düşük, menopoz sonrası 101 kadın 8 ay boyunca haftada 2 kez, 30 dakika gözetim altında ağır kuvvet ve sıçrama egzersizi yaptı. Bel omurgası kemik yoğunlukları %2,9 arttı; hafif egzersiz grubunda %1,2 azaldı.",
    "foot": "Ağır yüklere uzman eşliğinde, kademeli geç.",
-   "source": "Kaynak: Watson ve ark., J Bone Miner Res 2018 (LIFTMOR) · 101 kişi"
+   "source": "Kaynak: Watson ve ark., J Bone Miner Res 2018 (LIFTMOR) · 101 kişi",
+   "cy": 1090,
+   "bsize": 26
   },
   {
    "kind": "photo",
@@ -57,8 +62,9 @@
     "Brokoli, lahana",
     "Tofu"
    ],
-   "bsize": 32,
-   "source": "Kaynak: NIH Office of Dietary Supplements · Harvard Health"
+   "source": "Kaynak: NIH Office of Dietary Supplements · Harvard Health",
+   "cy": 800,
+   "bsize": 26
   },
   {
    "kind": "photo",
@@ -66,7 +72,8 @@
    "title": "4 · D vitamini",
    "body": "Kalsiyumun bağırsaktan emilmesine yardım eder. 19–70 yaş: günde 600 IU (15 µg). Kaynaklar: güneş, yağlı balık.",
    "foot": "Kışın D vitamini postumuza da bak. Takviye dozunu doktorunla belirle.",
-   "source": "Kaynak: Mayo Clinic, Bone health"
+   "source": "Kaynak: Mayo Clinic, Bone health",
+   "cy": 1050
   },
   {
    "kind": "photo",
@@ -80,7 +87,8 @@
     "Uzun süreli bazı ilaçlar (ör. kortizon, mide koruyucular)"
    ],
    "foot": "İlacını kendi kendine bırakma; doktoruna sor.",
-   "source": "Kaynak: Mayo Clinic, Bone health"
+   "source": "Kaynak: Mayo Clinic, Bone health",
+   "cy": 1040
   },
   {
    "kind": "photo",
@@ -93,7 +101,9 @@
     "D vitaminini kontrol ettir"
    ],
    "foot": "30'larındaki arkadaşına gönder.",
-   "source": "Kaynaklar: Mayo Clinic · Harvard Health · NIH ODS · Watson ve ark., JBMR 2018 (LIFTMOR)"
+   "source": "Kaynaklar: Mayo Clinic · Harvard Health · NIH ODS · Watson ve ark., JBMR 2018 (LIFTMOR)",
+   "cy": 675,
+   "mx": 250
   }
  ]
 }

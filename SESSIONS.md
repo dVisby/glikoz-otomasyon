@@ -90,3 +90,4 @@
 - 2026-12-04: 038 uyku odası sessiz Reels (hazırlık maddesi 10, onaylı metin). Görseller Canva, Muharrem indirdi; önce düşük çözünürlüklü önizlemeyle yerleşim taslağı gösterildi. Sahne 4 'loş oda ışığı' → 'orta düzey oda ışığı' (çalışmada loş = kontrol). Caption '20 saniyede' → '40 saniyede'.
 - 2026-12-04: 038 düzeltme (Muharrem): metinsiz son görsel sahnesi (karanlık oda) çıkarıldı; 42,3 sn.
 - 2026-12-06: 039 kemik sağlığı carousel (hazırlık maddesi 15). Metin düzeltmeleri (pickleball çıktı, 'Yapılan bir çalışmada', son sayfada yalnız paylaş çağrısı). Yazılar ortada (Muharrem). posts.py: photo kartı, logo en üstte, marka adı sabiti.
+- 2026-12-07: 039 v2: yazı kartları küçültüldü (başlık 44, gövde 28/26 px, dar dolgu) ve her sayfada konusunu kapatmayacak yüksekliğe alındı (Muharrem: yazılar görselin yarısını kapatıyordu).
