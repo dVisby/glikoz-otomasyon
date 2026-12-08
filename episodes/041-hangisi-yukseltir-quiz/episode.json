@@ -1,0 +1,253 @@
+{
+  "id": "041",
+  "slug": "hangisi-yukseltir-quiz",
+  "title": "Hangisi kan şekerini daha çok yükseltir?",
+  "coverTitle": "Hangisi daha çok",
+  "coverSub": "yükseltir?",
+  "coverImg": "img/kapak.jpg",
+  "date": "2026-12-08",
+  "scenes": [
+    {
+      "type": "photo",
+      "img": "img/kapak.jpg",
+      "keyword": "Hangisi kan şekerini",
+      "keywordSub": "daha çok yükseltir?\nAynı gramajda 3 soru.\nTahminini yorumlara yaz!",
+      "hook": true,
+      "lines": [
+        {
+          "text": "Hangisi kan şekerini daha çok yükseltir? Aynı gramajda 3 soru. Tahminini yorumlara yaz!",
+          "nocap": true
+        }
+      ],
+      "subSize": 56
+    },
+    {
+      "type": "photo",
+      "img": "img/muz-hurma.jpg",
+      "keyword": "1. soru",
+      "keywordSub": "100 g muz mu,\n100 g hurma mı?",
+      "subSize": 60,
+      "lines": [
+        {
+          "text": "1. soru 100 g muz mu, 100 g hurma mı?",
+          "nocap": true
+        }
+      ]
+    },
+    {
+      "type": "photo",
+      "img": "img/vs-muz-hurma.jpg",
+      "keyword": "Cevap: hurma",
+      "keywordSub": "Yüzde karbonhidrat miktarı",
+      "subSize": 50,
+      "lines": [
+        {
+          "text": "Cevap: hurma. Yüzde karbonhidrat miktarı",
+          "nocap": true
+        }
+      ],
+      "source": "Muz: Acıbadem, USDA · Hurma: ürün etiketleri",
+      "kenBurns": true,
+      "kb": {
+        "z": [
+          1.0,
+          1.02
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      },
+      "noBottomShade": true
+    },
+    {
+      "type": "photo",
+      "img": "img/hurma.jpg",
+      "keyword": "Kurudukça şekeri yoğunlaşır",
+      "keywordSub": "Tanesi küçük diye aldanma.",
+      "subSize": 54,
+      "lines": [
+        {
+          "text": "Kurudukça şekeri yoğunlaşır Tanesi küçük diye aldanma.",
+          "nocap": true
+        }
+      ]
+    },
+    {
+      "type": "photo",
+      "img": "img/ayran-soda.jpg",
+      "keyword": "2. soru",
+      "keywordSub": "100 ml ayran mı,\nsade soda mı?",
+      "subSize": 60,
+      "lines": [
+        {
+          "text": "2. soru 100 ml ayran mı, sade soda mı?",
+          "nocap": true
+        }
+      ]
+    },
+    {
+      "type": "photo",
+      "img": "img/vs-ayran-soda.jpg",
+      "keyword": "Cevap: ayran",
+      "keywordSub": "Yüzde karbonhidrat miktarı",
+      "subSize": 50,
+      "lines": [
+        {
+          "text": "Cevap: ayran. Yüzde karbonhidrat miktarı",
+          "nocap": true
+        }
+      ],
+      "source": "Ayran ürün etiketleri (Sütaş, Torku, Eker, Pınar)",
+      "kenBurns": true,
+      "kb": {
+        "z": [
+          1.0,
+          1.02
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      },
+      "noBottomShade": true
+    },
+    {
+      "type": "photo",
+      "img": "img/ayran-soda.jpg",
+      "keyword": "Ayranda çok az: süt şekeri.",
+      "keywordSub": "Aromalı sodada şeker olabilir;\netikete bak.",
+      "subSize": 54,
+      "lines": [
+        {
+          "text": "Ayranda çok az: süt şekeri. Aromalı sodada şeker olabilir; etikete bak.",
+          "nocap": true
+        }
+      ],
+      "kb": {
+        "z": [
+          1.12,
+          1.0
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "type": "photo",
+      "img": "img/pirinc-bulgur.jpg",
+      "keyword": "3. soru",
+      "keywordSub": "100 g pirinç mi,\n100 g bulgur mu?",
+      "subSize": 60,
+      "lines": [
+        {
+          "text": "3. soru 100 g pirinç mi, 100 g bulgur mu?",
+          "nocap": true
+        }
+      ]
+    },
+    {
+      "type": "photo",
+      "img": "img/vs-pirinc-bulgur.jpg",
+      "keyword": "Cevap: pirinç",
+      "keywordSub": "Yüzde karbonhidrat miktarı",
+      "subSize": 50,
+      "lines": [
+        {
+          "text": "Cevap: pirinç. Yüzde karbonhidrat miktarı",
+          "nocap": true
+        }
+      ],
+      "source": "Çiğ pirinç ve bulgur ürün etiketleri",
+      "kenBurns": true,
+      "kb": {
+        "z": [
+          1.0,
+          1.02
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      },
+      "noBottomShade": true
+    },
+    {
+      "type": "photo",
+      "img": "img/bulgur.jpg",
+      "keyword": "Aynı porsiyonda bulgurun",
+      "keywordSub": "karbonhidratı daha az,\nlifi birkaç kat fazla.",
+      "subSize": 60,
+      "lines": [
+        {
+          "text": "Aynı porsiyonda bulgurun karbonhidratı daha az, lifi birkaç kat fazla.",
+          "nocap": true
+        }
+      ]
+    },
+    {
+      "type": "photo",
+      "img": "img/kapak.jpg",
+      "keyword": "Kaçını bildin?",
+      "keywordSub": "Yoruma yaz: 3/3 mü?",
+      "subSize": 60,
+      "lines": [
+        {
+          "text": "Kaçını bildin? Yoruma yaz: 3/3 mü?",
+          "nocap": true
+        }
+      ]
+    }
+  ],
+  "caption": "Hangisi kan şekerini daha çok yükseltir? 🍌 Aynı gramajda muz mu hurma mı, ayran mı soda mı, pirinç mi bulgur mu: kan şekerini dengelemek isteyenler için üç soruluk mini quiz.\n\n100 g hurmada muzun 3–4 katı karbonhidrat var. Ayran çok az yükseltir, sade soda hiç. Bulgur, pirince göre daha az karbonhidrat ve birkaç kat daha fazla lif veriyor.\n\nDeğerler 100 g (ayran 100 ml) için yüzde karbonhidrat miktarıdır; markaya ve çeşide göre değişir. Pirinç ve bulgur çiğ (paket) değeridir.\n\n💬 Kaçını bildin? 3/3 yaz · 💾 Kaydet · 📤 \"Hurma şekeri yükseltmez\" diyen birine gönder",
+  "sources": [
+    "Muz: Acıbadem (100 g'da 17,6 g karbonhidrat); USDA (22,8 g)",
+    "Hurma: ürün etiketleri, 100 g'da 58 g (Balkhoorma) – 78 g (Tadım) karbonhidrat",
+    "Ayran: ürün etiketleri, 100 ml'de 2,0–3,7 g karbonhidrat (Sütaş, Torku, Eker, Pınar)",
+    "Pirinç (çiğ, baldo): ürün etiketleri, 73–80 g karbonhidrat, 0,7–4 g lif (Migros, Reis, Yayla)",
+    "Bulgur (çiğ, pilavlık): ürün etiketleri, 66–70 g karbonhidrat, 5–10 g lif (Reis, Tat, Doyum, Migros)"
+  ],
+  "hashtags": [
+    "#kanşekeri",
+    "#glisemikindeks",
+    "#sağlıklıbeslenme",
+    "#metabolikSağlık"
+  ],
+  "notes": "Hazırlık: proje dosyası hazirlik-quiz-ve-kuruyemis-porsiyon.md rev.3 (Muharrem onaylı 2026-12-08). Sessiz Reels, 036/040 kalıbı. Aynı gramaj kıyası; kart başlığı 'Yüzde karbonhidrat miktarı' (Muharrem). 'Aynı porsiyonda ... lifi birkaç kat fazla' (yedi kat markaya göre tutmadığı için).",
+  "cta": {
+    "save": "",
+    "comment": "Kaçını bildin?\n3/3 mü?",
+    "share": "Yorumlarda paylaş 👇"
+  },
+  "theme": "krem",
+  "capSize": 62,
+  "ctaSize": 50,
+  "kenBurns": true,
+  "captionDisclaimer": false,
+  "pillY": 290,
+  "badgeY": 130,
+  "capY": 560,
+  "srcSize": 28,
+  "ctaNoIcon": [
+    "share"
+  ],
+  "ctaBgY": 1330
+}

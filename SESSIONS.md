@@ -94,3 +94,4 @@
 - 2026-12-07: 039 v3: 'Ağırlık taşıyan hareket' → 'Kemiğe yük bindiren hareket' (kart 4, Muharrem seçti); kart 9 'Yük taşı' → 'Kemiğe yük bindir'; caption ilk cümlesi de aynı ifadeye çekildi.
 - 2026-12-07: 040 kış sebzeleri taslak render (Canva önizlemeleriyle, 39,2 sn sessiz); logo.js/bg.js yeni marka; ctaBgY eklendi. Tam çözünürlüklü görseller bekleniyor.
 - 2026-12-07: 040 son render (yüksek çözünürlük; Canva görseli → tek sayfalı tasarım → 1080×1920 JPG export, Chrome ile indirildi). Replicate kredisi yok.
+- 2026-12-08: 041 quiz + 042 kuruyemiş sessiz Reels (proje dosyası hazirlik-quiz-ve-kuruyemis-porsiyon.md rev.3). Muharrem: aynı gramaj kıyası, 'Yüzde karbonhidrat miktarı', 'Aynı porsiyonda', Türkiye kaynakları, kuru meyve teaser'ı, cevaplarda besinler yan yana. 19 Canva görseli tek tasarımda (19 sayfa) → JPG export → built-in browser'da tek kanvasa birleştirilip indirildi; Muharrem Downloads'tan Glikoz Gunlugum'a taşıdı.

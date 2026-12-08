@@ -489,7 +489,7 @@ function photoOverlay(s, lt) {   // gradients + logo badge + keyword pill + sour
     const g1 = ctx.createLinearGradient(0, 0, 0, 640); g1.addColorStop(0, 'rgba(20,20,12,.45)'); g1.addColorStop(1, 'rgba(20,20,12,0)');
     ctx.fillStyle = g1; ctx.fillRect(0, 0, W, 640);
     const g2 = ctx.createLinearGradient(0, 1180, 0, H); g2.addColorStop(0, 'rgba(20,20,12,0)'); g2.addColorStop(1, 'rgba(20,20,12,.5)');
-    ctx.fillStyle = g2; ctx.fillRect(0, 1180, W, H - 1180);
+    if (!s.noBottomShade) { ctx.fillStyle = g2; ctx.fillRect(0, 1180, W, H - 1180); }   // noBottomShade: alt kararma yok (görselde beyaz kartlar varken)
     ctx.restore();
     logoBadge(940, EP.badgeY || 352, 72, .7);
     if (s.keyword) {

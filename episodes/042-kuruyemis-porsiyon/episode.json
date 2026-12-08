@@ -1,0 +1,166 @@
+{
+  "id": "042",
+  "slug": "kuruyemis-porsiyon",
+  "title": "Bir avuç kuruyemiş ne kadar?",
+  "coverTitle": "Bir avuç kuruyemiş",
+  "coverSub": "ne kadar?",
+  "coverImg": "img/kapak.jpg",
+  "date": "2026-12-08",
+  "scenes": [
+    {
+      "type": "photo",
+      "img": "img/kapak.jpg",
+      "keyword": "Bir avuç kuruyemiş",
+      "keywordSub": "ne kadar?\nBir porsiyondan fazla olabilir!",
+      "subSize": 56,
+      "hook": true,
+      "lines": [
+        {
+          "text": "Bir avuç kuruyemiş ne kadar? Bir porsiyondan fazla olabilir!",
+          "nocap": true
+        }
+      ]
+    },
+    {
+      "type": "photo",
+      "img": "img/terazi.jpg",
+      "keyword": "1 porsiyon = 30 g",
+      "keywordSub": "1 avuç fındık = 40–50 g",
+      "subSize": 60,
+      "lines": [
+        {
+          "text": "1 porsiyon = 30 g 1 avuç fındık = 40–50 g",
+          "nocap": true
+        }
+      ],
+      "source": "T.C. Sağlık Bakanlığı (HSGM) · TÜBER"
+    },
+    {
+      "type": "photo",
+      "img": "img/findik.jpg",
+      "keyword": "Fındık",
+      "keywordSub": "30 g ≈ 30 tane",
+      "subSize": 60,
+      "lines": [
+        {
+          "text": "Fındık 30 g ≈ 30 tane",
+          "nocap": true
+        }
+      ],
+      "source": "TÜBER 2015"
+    },
+    {
+      "type": "photo",
+      "img": "img/badem.jpg",
+      "keyword": "Badem",
+      "keywordSub": "30 g ≈ 24 tane",
+      "subSize": 60,
+      "lines": [
+        {
+          "text": "Badem 30 g ≈ 24 tane",
+          "nocap": true
+        }
+      ],
+      "source": "HSGM: 8 badem ≈ 10 g"
+    },
+    {
+      "type": "photo",
+      "img": "img/antep.jpg",
+      "keyword": "Antep fıstığı",
+      "keywordSub": "30 g ≈ 49 tane (iç fıstık)",
+      "subSize": 60,
+      "lines": [
+        {
+          "text": "Antep fıstığı 30 g ≈ 49 tane (iç fıstık)",
+          "nocap": true
+        }
+      ],
+      "source": "USDA"
+    },
+    {
+      "type": "photo",
+      "img": "img/kaju.jpg",
+      "keyword": "Kaju",
+      "keywordSub": "30 g ≈ 18 tane",
+      "subSize": 60,
+      "lines": [
+        {
+          "text": "Kaju 30 g ≈ 18 tane",
+          "nocap": true
+        }
+      ],
+      "source": "USDA"
+    },
+    {
+      "type": "photo",
+      "img": "img/ceviz.jpg",
+      "keyword": "Ceviz",
+      "keywordSub": "30 g ≈ 7 bütün ceviz",
+      "subSize": 60,
+      "lines": [
+        {
+          "text": "Ceviz 30 g ≈ 7 bütün ceviz",
+          "nocap": true
+        }
+      ],
+      "source": "USDA"
+    },
+    {
+      "type": "photo",
+      "img": "img/tabak.jpg",
+      "keyword": "Kan şekerini az yükseltir,",
+      "keywordSub": "ama kalorisi yoğun.\nÇerez kasesini ortaya koyma;\nherkese bir porsiyon ayır.",
+      "subSize": 52,
+      "lines": [
+        {
+          "text": "Kan şekerini az yükseltir, ama kalorisi yoğun. Çerez kasesini ortaya koyma; herkese bir porsiyon ayır.",
+          "nocap": true
+        }
+      ]
+    },
+    {
+      "type": "photo",
+      "img": "img/kuru-meyve.jpg",
+      "keyword": "Kuru meyvede porsiyon",
+      "keywordSub": "daha da küçük.\nO da bir sonraki videoda!",
+      "subSize": 56,
+      "lines": [
+        {
+          "text": "Kuru meyvede porsiyon daha da küçük. O da bir sonraki videoda!",
+          "nocap": true
+        }
+      ]
+    }
+  ],
+  "caption": "Bir avuç kuruyemiş ne kadar? 🌰 Sağlıklı atıştırmalık diye yediğimiz \"bir avuç\", çoğu zaman bir porsiyondan fazla: Sağlık Bakanlığı'na göre 1 porsiyon 30 g, 1 avuç fındık ise 40–50 g.\n\n30 g ≈ 30 fındık, 24 badem, 49 iç antep fıstığı, 18 kaju ya da 7 ceviz. Kuruyemiş kan şekerini az yükseltir ama kalorisi yoğun; çerez kasesini ortaya koymak yerine herkese bir porsiyon ayır.\n\nTane sayıları ortalama boyuta göredir; ürüne göre değişir.\n\n💾 Kaydet, çerez tabağını hazırlarken aç · 💬 Senin favorin hangisi? · 📤 Paketi bitirene kadar yiyen birine gönder",
+  "sources": [
+    "T.C. Sağlık Bakanlığı HSGM / Hacettepe, Yağlı Tohumların Beslenmemizdeki Yeri: 1 porsiyon yağlı tohum 30 g; 1 avuç fındık içi 40–50 g; 8 orta boy badem 10 g",
+    "TÜBER 2015 (MEB sağlıklı beslenme broşüründen): fındık 30 adet / 30 g",
+    "USDA FoodData Central porsiyon ölçüleri (1 oz ≈ 28 g): antep fıstığı 49, kaju 18, ceviz 14 yarım (7 bütün)"
+  ],
+  "hashtags": [
+    "#kuruyemiş",
+    "#sağlıklıatıştırmalık",
+    "#porsiyonkontrolü",
+    "#kanşekeri"
+  ],
+  "notes": "Hazırlık: proje dosyası hazirlik-quiz-ve-kuruyemis-porsiyon.md rev.3 (Muharrem onaylı 2026-12-08). Sessiz Reels. Türkiye kaynakları öncelikli; ceviz/antep/kaju USDA. Sonda kuru meyve teaser'ı (Muharrem).",
+  "cta": {
+    "save": "",
+    "comment": "Senin favorin\nhangisi?",
+    "share": "Yorumlarda paylaş 👇"
+  },
+  "theme": "krem",
+  "capSize": 62,
+  "ctaSize": 50,
+  "kenBurns": true,
+  "captionDisclaimer": false,
+  "pillY": 290,
+  "badgeY": 130,
+  "capY": 560,
+  "srcSize": 28,
+  "ctaNoIcon": [
+    "share"
+  ],
+  "ctaBgY": 1330
+}
