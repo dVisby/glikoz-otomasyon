@@ -1,0 +1,44 @@
+{
+ "voice_offset": 0,
+ "voice_duration": 0,
+ "silent": true,
+ "lines": [
+  {
+   "start": -0.15,
+   "end": 3.05
+  },
+  {
+   "start": 3.35,
+   "end": 6.95
+  },
+  {
+   "start": 7.25,
+   "end": 11.05
+  },
+  {
+   "start": 11.35,
+   "end": 15.35
+  },
+  {
+   "start": 15.65,
+   "end": 19.05
+  },
+  {
+   "start": 19.35,
+   "end": 22.75
+  },
+  {
+   "start": 23.05,
+   "end": 26.45
+  },
+  {
+   "start": 26.75,
+   "end": 29.75
+  },
+  {
+   "start": 30.05,
+   "end": 33.85
+  }
+ ],
+ "total": 36.15
+}

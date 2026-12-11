@@ -1,0 +1,291 @@
+{
+  "id": "043",
+  "slug": "kuru-meyve-porsiyon",
+  "title": "Kuru meyvede 1 porsiyon kaç tane?",
+  "coverTitle": "Kuru meyvede 1 porsiyon",
+  "coverSub": "kaç tane?",
+  "coverImg": "img/kapak.jpg",
+  "date": "2026-12-11",
+  "caption": "Kuru meyvede 1 porsiyon kaç tane? 🍑 Sağlıklı atıştırmalık diye yediğimiz kuru meyvede porsiyon küçük: Türkiye Beslenme Rehberi'ne göre 1 porsiyon şeker eklenmemiş kuru meyve 30 g.\n\n30 g ≈ 1 tepeleme yemek kaşığı kuru üzüm, 3 Medine ya da 1 Kudüs hurması, 2 kuru incir, 4 kuru kayısı ya da 3 kuru erik. Şeker oranı da farklı: kuru üzümde %69–71, hurmada %60–65, kuru incirde %50–56, kuru kayısıda %40–45, kuru erikte yaklaşık %25.\n\nTabağa sayarak koy; etikette şeker ya da glikoz şurubu eklenmiş olmasın.\n\nTane sayıları ve şeker oranları ortalama boyuta ve markaya göre değişir.\n\n💾 Kaydet, kuru meyve tabağını hazırlarken aç · 💬 Senin favorin hangi kuru meyve? · 📤 Kuru meyveyi avuçla yiyen birine gönder",
+  "sources": [
+    "TÜBER ideal gramajlar: kuru meyveler 30 g",
+    "T.C. Sağlık Bakanlığı okul yiyecek standartları: kuru meyve en fazla 30 g, şeker katkısız",
+    "Acıbadem: 30 g ≈ 1 tepeleme yemek kaşığı kuru üzüm, 2 kuru incir, 3 kuru erik; 1 kuru kayısı ≈ 15–20 kcal (→ ≈ 4 tane/30 g, bizim hesabımız)",
+    "yemek.com: Medine hurması 10–12 g, Kudüs hurması ≈ 25 g",
+    "Türk ürün etiketleri (100 g'da şeker): üzüm 69–71 (Adalılar, Dovido); hurma 60–65 (Tadım); incir 50–56 (Aydın, Gülmaş, Dovido); kayısı 40–45 (Tadım, Master Farm, Migros); erik 25 (Tadım)"
+  ],
+  "hashtags": [
+    "#kurumeyve",
+    "#kanşekeri",
+    "#porsiyonkontrolü",
+    "#sağlıklıatıştırmalık"
+  ],
+  "notes": "Hazırlık: claude/hazirlik-kuru-meyve-porsiyon.md (Muharrem revizyonu 2026-12-10: küp yerine % şeker). Sessiz Reels, 042'nin devamı.",
+  "cta": {
+    "save": "",
+    "comment": "Senin favorin\nhangi kuru meyve?",
+    "share": "Yorumlarda paylaş 👇"
+  },
+  "theme": "krem",
+  "capSize": 62,
+  "ctaSize": 50,
+  "kenBurns": true,
+  "captionDisclaimer": false,
+  "pillY": 1150,
+  "badgeY": 130,
+  "capY": 560,
+  "srcSize": 28,
+  "ctaNoIcon": [
+    "share"
+  ],
+  "ctaBgY": 1330,
+  "scenes": [
+    {
+      "type": "photo",
+      "img": "img/kapak.jpg",
+      "keyword": "Kuru meyvede 1 porsiyon",
+      "keywordSub": "kaç tane?",
+      "lines": [
+        {
+          "text": "Kuru meyvede 1 porsiyon kaç tane?",
+          "nocap": true
+        }
+      ],
+      "hook": true,
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "type": "photo",
+      "img": "img/terazi.jpg",
+      "keyword": "1 porsiyon kuru meyve",
+      "keywordSub": "= 30 g\n(şeker eklenmemiş)",
+      "subSize": 56,
+      "lines": [
+        {
+          "text": "1 porsiyon kuru meyve = 30 g (şeker eklenmemiş)",
+          "nocap": true
+        }
+      ],
+      "source": "TÜBER · T.C. Sağlık Bakanlığı",
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "type": "photo",
+      "img": "img/uzum.jpg",
+      "keyword": "Kuru üzüm",
+      "keywordSub": "30 g ≈ 1 tepeleme yemek kaşığı\n%69–71 şeker",
+      "subSize": 54,
+      "lines": [
+        {
+          "text": "Kuru üzüm 30 g ≈ 1 tepeleme yemek kaşığı %69–71 şeker",
+          "nocap": true
+        }
+      ],
+      "source": "Acıbadem · ürün etiketleri",
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "type": "photo",
+      "img": "img/hurma.jpg",
+      "keyword": "Hurma",
+      "keywordSub": "30 g ≈ 3 Medine\nya da 1 Kudüs hurması\n%60–65 şeker",
+      "subSize": 54,
+      "lines": [
+        {
+          "text": "Hurma 30 g ≈ 3 Medine ya da 1 Kudüs hurması %60–65 şeker",
+          "nocap": true
+        }
+      ],
+      "source": "yemek.com · ürün etiketleri",
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "type": "photo",
+      "img": "img/incir.jpg",
+      "keyword": "Kuru incir",
+      "keywordSub": "30 g ≈ 2 tane\n%50–56 şeker",
+      "subSize": 56,
+      "lines": [
+        {
+          "text": "Kuru incir 30 g ≈ 2 tane %50–56 şeker",
+          "nocap": true
+        }
+      ],
+      "source": "Acıbadem · ürün etiketleri",
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "type": "photo",
+      "img": "img/kayisi.jpg",
+      "keyword": "Kuru kayısı",
+      "keywordSub": "30 g ≈ 4 tane\n%40–45 şeker",
+      "subSize": 56,
+      "lines": [
+        {
+          "text": "Kuru kayısı 30 g ≈ 4 tane %40–45 şeker",
+          "nocap": true
+        }
+      ],
+      "source": "Acıbadem · ürün etiketleri",
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "type": "photo",
+      "img": "img/erik.jpg",
+      "keyword": "Kuru erik",
+      "keywordSub": "30 g ≈ 3 tane\n≈ %25 şeker",
+      "subSize": 56,
+      "lines": [
+        {
+          "text": "Kuru erik 30 g ≈ 3 tane ≈ %25 şeker",
+          "nocap": true
+        }
+      ],
+      "source": "Acıbadem · ürün etiketi",
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "type": "photo",
+      "img": "img/sayma.jpg",
+      "keyword": "Tabağa sayarak koy.",
+      "lines": [
+        {
+          "text": "Tabağa sayarak koy.",
+          "nocap": true
+        }
+      ],
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "type": "photo",
+      "img": "img/etiket.jpg",
+      "keyword": "Etikete bak;",
+      "keywordSub": "şeker ya da glikoz şurubu\neklenmiş olmasın.",
+      "subSize": 52,
+      "lines": [
+        {
+          "text": "Etikete bak; şeker ya da glikoz şurubu eklenmiş olmasın.",
+          "nocap": true
+        }
+      ],
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}
