@@ -1,12 +1,12 @@
 {
   "id": "043",
   "slug": "kuru-meyve-porsiyon",
-  "title": "Kuru meyvede 1 porsiyon kaç tane?",
-  "coverTitle": "Kuru meyvede 1 porsiyon",
-  "coverSub": "kaç tane?",
+  "title": "Kuru meyvede 1 porsiyon kaç adet?",
+  "coverTitle": "Kuru meyvede",
+  "coverSub": "1 porsiyon kaç adet?",
   "coverImg": "img/kapak.jpg",
   "date": "2026-12-11",
-  "caption": "Kuru meyvede 1 porsiyon kaç tane? 🍑 Sağlıklı atıştırmalık diye yediğimiz kuru meyvede porsiyon küçük: Türkiye Beslenme Rehberi'ne göre 1 porsiyon şeker eklenmemiş kuru meyve 30 g.\n\n30 g ≈ 1 tepeleme yemek kaşığı kuru üzüm, 3 Medine ya da 1 Kudüs hurması, 2 kuru incir, 4 kuru kayısı ya da 3 kuru erik. Şeker oranı da farklı: kuru üzümde %69–71, hurmada %60–65, kuru incirde %50–56, kuru kayısıda %40–45, kuru erikte yaklaşık %25.\n\nTabağa sayarak koy; etikette şeker ya da glikoz şurubu eklenmiş olmasın.\n\nTane sayıları ve şeker oranları ortalama boyuta ve markaya göre değişir.\n\n💾 Kaydet, kuru meyve tabağını hazırlarken aç · 💬 Senin favorin hangi kuru meyve? · 📤 Kuru meyveyi avuçla yiyen birine gönder",
+  "caption": "Kuru meyvede 1 porsiyon kaç adet? 🍑 Sağlıklı atıştırmalık diye yediğimiz kuru meyvede porsiyon küçük: Türkiye Beslenme Rehberi'ne göre 1 porsiyon şeker eklenmemiş kuru meyve 30 g.\n\n30 g ≈ 1 tepeleme yemek kaşığı kuru üzüm, 3 Medine ya da 1 Kudüs hurması, 2 kuru incir, 4 kuru kayısı ya da 3 kuru erik. Şeker oranı da farklı: kuru üzümde %69–71, hurmada %60–65, kuru incirde %50–56, kuru kayısıda %40–45, kuru erikte yaklaşık %25.\n\nTabağa sayarak koy; etikette şeker ya da glikoz şurubu eklenmiş olmasın.\n\nTane sayıları ve şeker oranları ortalama boyuta ve markaya göre değişir.\n\n💾 Kaydet, kuru meyve tabağını hazırlarken aç · 💬 Senin favorin hangi kuru meyve? · 📤 Kuru meyveyi avuçla yiyen birine gönder",
   "sources": [
     "TÜBER ideal gramajlar: kuru meyveler 30 g",
     "T.C. Sağlık Bakanlığı okul yiyecek standartları: kuru meyve en fazla 30 g, şeker katkısız",
@@ -44,10 +44,10 @@
       "type": "photo",
       "img": "img/kapak.jpg",
       "keyword": "Kuru meyvede 1 porsiyon",
-      "keywordSub": "kaç tane?",
+      "keywordSub": "kaç adet?",
       "lines": [
         {
-          "text": "Kuru meyvede 1 porsiyon kaç tane?",
+          "text": "Kuru meyvede 1 porsiyon kaç adet?",
           "nocap": true
         }
       ],
@@ -71,11 +71,10 @@
       "type": "photo",
       "img": "img/terazi.jpg",
       "keyword": "1 porsiyon kuru meyve",
-      "keywordSub": "= 30 g\n(şeker eklenmemiş)",
-      "subSize": 56,
+      "keywordSub": "= 30 g",
       "lines": [
         {
-          "text": "1 porsiyon kuru meyve = 30 g (şeker eklenmemiş)",
+          "text": "1 porsiyon kuru meyve = 30 g",
           "nocap": true
         }
       ],
