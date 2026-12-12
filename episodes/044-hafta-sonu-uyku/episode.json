@@ -1,0 +1,215 @@
+{
+  "id": "044",
+  "slug": "hafta-sonu-uyku",
+  "title": "Hafta sonu uykusu, uykusuzluğu telafi eder mi?",
+  "coverTitle": "Hafta sonu uykusu",
+  "coverSub": "uykusuzluğu telafi eder mi?",
+  "date": "2026-12-11",
+  "voice": {
+    "name": "AURA VOX",
+    "voice_id": "jk1pqab9OzEmS07w0u2T",
+    "model": "eleven_v4"
+  },
+  "scenes": [
+    {
+      "type": "photo",
+      "img": "img/kapak.jpg",
+      "lines": [
+        {
+          "text": "Hafta sonu öğlene kadar uyumak, hafta içi uykusuzluğunu telafi eder mi?",
+          "nocap": true
+        }
+      ],
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      },
+      "keyword": "Hafta sonu öğlene kadar uyumak,",
+      "keywordSub": "hafta içi uykusuzluğunu\ntelafi eder mi?",
+      "subSize": 56,
+      "hook": true
+    },
+    {
+      "type": "photo",
+      "img": "img/lab.jpg",
+      "lines": [
+        "Bir çalışmada gençler 2 hafta laboratuvarda kaldı. Bir grup her gece 5 saat uyudu.",
+        "Diğer grup hafta içi 5'er saat, hafta sonu ise istediği kadar uyudu."
+      ],
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      },
+      "source": "Kaynak: Depner ve ark., Current Biology 2019 · 36 kişi"
+    },
+    {
+      "type": "photo",
+      "img": "img/yorgun.jpg",
+      "lines": [
+        "Sürekli 5 saat uyuyan grupta insülin duyarlılığı %13 düştü."
+      ],
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      },
+      "source": "Kaynak: Depner ve ark., 2019 · NIH"
+    },
+    {
+      "type": "photo",
+      "img": "img/haftasonu.jpg",
+      "lines": [
+        "Hafta sonu telafi uykusu yapanlarda insülin duyarlılığı %27 civarında düştü."
+      ],
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      },
+      "source": "Kaynak: Depner ve ark., 2019 · NIH"
+    },
+    {
+      "type": "photo",
+      "img": "img/buzdolabi.jpg",
+      "lines": [
+        "Kilo aldılar, akşam yemeğinden sonra daha çok atıştırdılar."
+      ],
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      },
+      "source": "Kaynak: NIH"
+    },
+    {
+      "type": "photo",
+      "img": "img/olcum.jpg",
+      "lines": [
+        "İnsülin duyarlılığı, hücrelerinin insüline ne kadar iyi yanıt verdiğidir.",
+        "Düştüğünde şeker kanda kalır; zamanla prediyabet ve tip 2 diyabet riski artar."
+      ],
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      },
+      "source": "Kaynak: NIDDK · CDC"
+    },
+    {
+      "type": "photo",
+      "img": "img/sabah.jpg",
+      "lines": [
+        "Hafta içi 7-8 saat uyu. Hafta sonu ise kalkış saatini 1 saatten fazla kaydırmamaya çalış."
+      ],
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      },
+      "source": "Bizim önerimiz"
+    }
+  ],
+  "caption": "Hafta sonu uyuyarak uykusuzluğu telafi edebilir miyiz? 😴 Bir laboratuvar çalışmasında hafta içi 5 saat uyuyup hafta sonu telafi edenlerde insülin duyarlılığı yine düştü, kilo yine arttı.\n\nCurrent Biology'de yayımlanan bu küçük çalışmada (36 kişi) her gece 5 saat uyuyan grupta insülin duyarlılığı %13, hafta sonu istediği kadar uyuyan grupta ise %27 civarında azaldı; iki grup da kilo aldı ve akşamları daha çok atıştırdı.\n\nİnsülin duyarlılığı, hücrelerinin insüline ne kadar iyi yanıt verdiğini gösterir. Düştüğünde şeker kanda daha uzun kalır ve zamanla prediyabet ve tip 2 diyabet riski artar.\n\nBu hafta sonu: hafta içi 7-8 saat uyumayı hedefle, hafta sonu kalkış saatini 1 saatten fazla kaydırmamaya çalış.\n\nSen uyku düzenine dikkat ediyor musun? Yorumlarda paylaş👇\n\n💾 Kaydet · 📤 Hafta sonu öğlene kadar uyuyan birine gönder",
+  "sources": [
+    "Depner CM ve ark., Ad libitum weekend recovery sleep fails to prevent metabolic dysregulation…, Current Biology 2019;29(6):957-967 (36 kişi; telafi grubu 14 kişi)",
+    "NIH Research Matters, Weekend catch-up can't counter chronic sleep deprivation (2019): insülin duyarlılığı %13 (sürekli 5 saat) ve %27 (hafta sonu telafi) düştü",
+    "NIDDK, Insulin Resistance & Prediabetes",
+    "CDC, About Insulin Resistance and Type 2 Diabetes"
+  ],
+  "hashtags": [
+    "#uyku",
+    "#insülinDirenci",
+    "#kanşekeri",
+    "#metabolikSağlık"
+  ],
+  "notes": "Hazırlık: claude/hazirlik-co-inme-kadin-kalp-krizi-hafta-sonu-uyku.md bölüm 4 (Muharrem düzeltmeleri 2026-12-11). Sessiz Reels. Kaynak kartı yerine her sahnede kaynak satırı (036'dan beri). 7 Canva görseli (AI üretimi), tasarım DAHdbgt840g.",
+  "coverImg": "img/kapak.jpg",
+  "cta": {
+    "save": "",
+    "comment": "Sen uyku düzenine\ndikkat ediyor musun?",
+    "share": "Yorumlarda paylaş 👇"
+  },
+  "theme": "krem",
+  "capSize": 54,
+  "ctaSize": 50,
+  "kenBurns": true,
+  "captionDisclaimer": false,
+  "pillY": 1060,
+  "badgeY": 130,
+  "capY": 1230,
+  "srcY": 1440,
+  "srcSize": 26,
+  "ctaNoIcon": [
+    "share"
+  ],
+  "ctaBgY": 1330,
+  "endGap": 0.2,
+  "endDur": 3.5,
+  "endFast": 2.5,
+  "coverY": 1250
+}
