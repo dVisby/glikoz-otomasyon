@@ -1,0 +1,236 @@
+{
+  "id": "045",
+  "slug": "kadin-kalp-krizi",
+  "title": "Kadınlarda kalp krizi farklı başlayabilir",
+  "coverTitle": "Kadınlarda",
+  "coverSub": "kalp krizi | her zaman göğüs | ağrısıyla gelmez",
+  "date": "2026-12-13",
+  "voice": {
+    "name": "AURA VOX",
+    "voice_id": "jk1pqab9OzEmS07w0u2T",
+    "model": "eleven_v4"
+  },
+  "scenes": [
+    {
+      "type": "photo",
+      "img": "img/kapak.jpg",
+      "lines": [
+        {
+          "text": "Kadınlarda kalp krizi her zaman göğüs ağrısıyla gelmez.",
+          "nocap": true
+        }
+      ],
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      },
+      "keyword": "Kadınlarda kalp krizi",
+      "keywordSub": "her zaman göğüs ağrısıyla\ngelmez.",
+      "subSize": 56,
+      "hook": true
+    },
+    {
+      "type": "photo",
+      "img": "img/gogus.jpg",
+      "lines": [
+        "En sık belirti yine göğüste ağrı, baskı ya da sıkışma."
+      ],
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      },
+      "source": "Kaynak: American Heart Association"
+    },
+    {
+      "type": "photo",
+      "img": "img/nefes.jpg",
+      "lines": [
+        "Ama göğüs ağrısı olmadan da başlayabilir: sebepsiz, ani nefes darlığı."
+      ],
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      },
+      "source": "Kaynak: American Heart Association"
+    },
+    {
+      "type": "photo",
+      "img": "img/bulanti.jpg",
+      "lines": [
+        "Bulantı, kusma, hazımsızlık. Çoğu zaman “midem bozuldu” sanılır."
+      ],
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      },
+      "source": "Kaynak: womenshealth.gov"
+    },
+    {
+      "type": "photo",
+      "img": "img/cene.jpg",
+      "lines": [
+        "Sırtta, boyunda, çenede ya da kolda ağrı."
+      ],
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      },
+      "source": "Kaynak: womenshealth.gov"
+    },
+    {
+      "type": "photo",
+      "img": "img/yorgun.jpg",
+      "lines": [
+        "Soğuk ter, baş dönmesi, olağandışı yorgunluk."
+      ],
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      },
+      "source": "Kaynak: American Heart Association"
+    },
+    {
+      "type": "photo",
+      "img": "img/ara.jpg",
+      "lines": [
+        "“Geçer” diye bekleme. Hemen 112'yi ara."
+      ],
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "type": "photo",
+      "img": "img/kaynak.jpg",
+      "lines": [
+        {
+          "text": "Kaynaklar",
+          "nocap": true
+        }
+      ],
+      "kb": {
+        "z": [
+          1.0,
+          1.05
+        ],
+        "x": [
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0
+        ]
+      },
+      "keyword": "Kaynaklar",
+      "keywordSub": "American Heart Association\nwomenshealth.gov\nLichtman ve ark., Circulation 2018",
+      "subSize": 44
+    }
+  ],
+  "caption": "Kadınlarda kalp krizi belirtileri nelerdir? ❤️ Kadınlarda da en sık belirti göğüs ağrısı; ama kalp krizi bazen göğüs ağrısı olmadan nefes darlığı, bulantı ya da sırt ve çene ağrısıyla başlayabiliyor.\n\nAmerikan Kalp Derneği'ne göre kadınlarda nefes darlığı, bulantı ve kusma, hazımsızlık, kolda, sırtta, boyunda ya da çenede ağrı, soğuk ter, baş dönmesi ve olağandışı yorgunluk görülebiliyor. Bu belirtiler \"mide bozukluğu\" ya da \"yorgunluk\" sanılıp kolayca geçiştiriliyor. Ani başlayan böyle bir tabloda bekleme, hemen 112'yi ara.\n\n💾 Kaydet · 📤 Annene, eşine, kız kardeşine gönder · 💬 Bu belirtileri biliyor muydun?",
+  "sources": [
+    "American Heart Association, Heart Attack Symptoms in Women: https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack/heart-attack-symptoms-in-women",
+    "womenshealth.gov (ABD Sağlık Bakanlığı), Know the symptoms of heart attack",
+    "AHA News, Heart attack symptoms: men vs. women (Circulation, 2019)",
+    "Lichtman JH ve ark., Sex differences in the presentation and perception of symptoms among young patients with myocardial infarction, Circulation 2018;137(8)"
+  ],
+  "hashtags": [
+    "#kalpKrizi",
+    "#kadınSağlığı",
+    "#kalpSağlığı",
+    "#sağlıklıYaşam"
+  ],
+  "notes": "Hazırlık: claude/hazirlik-co-inme-kadin-kalp-krizi-hafta-sonu-uyku.md bölüm 3 (carousel'den sessiz Reels'e, Muharrem 2026-12-11). Kaynak kartı photo sahnesi olarak (036 v1 kalıbı). 8 Canva görseli (AI üretimi, kurmaca kişiler). Aspirin önerisi bilerek yok.",
+  "coverImg": "img/kapak.jpg",
+  "coverY": 1250,
+  "cta": {
+    "save": "",
+    "comment": "Bu belirtileri\nbiliyor muydun?",
+    "share": "Annene, eşine, kız kardeşine gönder"
+  },
+  "theme": "krem",
+  "capSize": 54,
+  "ctaSize": 46,
+  "kenBurns": true,
+  "captionDisclaimer": false,
+  "pillY": 1060,
+  "badgeY": 130,
+  "capY": 1230,
+  "srcY": 1440,
+  "srcSize": 26,
+  "ctaBgY": 1330,
+  "endGap": 0.2,
+  "endDur": 3.5,
+  "endFast": 2.5
+}
