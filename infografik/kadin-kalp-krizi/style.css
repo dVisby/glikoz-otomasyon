@@ -1,0 +1,48 @@
+:root{--ink:#24301F;--olive:#4E6B45;--leaf:#7FA06A;--tile:#C8573A;--card:#FBFDF8;--mute:#55604E}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1350px;font-family:'Inter';color:var(--ink);position:relative;overflow:hidden;background:url(bg.jpg) center/cover}
+.veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(244,240,230,.93),rgba(238,234,222,.96))}
+.wrap{position:relative;z-index:1;padding:54px 70px 0}
+h1{font:800 64px/1.06 Inter;letter-spacing:-1.5px;max-width:800px}
+h1 em{font-style:normal;color:var(--tile)}
+.main{margin-top:26px;display:grid;grid-template-columns:150px 1fr;gap:24px;align-items:center;background:var(--card);border-radius:24px;padding:18px 26px;box-shadow:0 6px 18px rgba(80,70,50,.08)}
+.main img{width:150px;height:150px;border-radius:50%;object-fit:cover}
+.main b{display:block;font:800 30px/1.2 Inter}
+.main span{display:block;font:400 25px/1.35 Inter;color:var(--mute);margin-top:6px}
+.lead{font:700 30px/1.3 Inter;margin:24px 0 0;color:var(--olive)}
+.grid{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.s{background:var(--card);border-radius:22px;padding:18px 20px;display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:center;box-shadow:0 6px 18px rgba(80,70,50,.08)}
+.s img{width:110px;height:110px;border-radius:50%;object-fit:cover}
+.s b{display:block;font:800 26px/1.2 Inter}
+.s span{display:block;font:400 21px/1.3 Inter;color:var(--mute);margin-top:5px}
+.act{margin-top:20px;background:var(--tile);color:#fff;border-radius:22px;padding:20px 28px;display:flex;align-items:center;gap:22px}
+.act .n{font:800 60px Inter;background:#fff;color:var(--tile);border-radius:18px;padding:4px 18px}
+.act p{font:700 30px/1.25 Inter}
+.act p span{display:block;font:500 22px/1.3 Inter;opacity:.95;margin-top:4px}
+.src{position:absolute;left:70px;bottom:34px;font:400 15.5px/1.45 'DejaVu Sans Mono',monospace;color:#3d3a2f;max-width:780px;z-index:2}
+.logo{position:absolute;right:58px;bottom:28px;width:112px;height:112px;border-radius:50%;background:#FFFDF8;display:flex;align-items:center;justify-content:center;z-index:2;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+.logo img{width:98px}
+/* kapak */
+.cover{background:none}
+.cover .photo{position:absolute;inset:0;background:url(kapak-foto.jpg) center top/cover}
+.cover .panel{position:absolute;left:70px;right:70px;bottom:120px;background:rgba(251,248,242,.9);border-radius:32px;padding:40px 46px;box-shadow:0 10px 34px rgba(0,0,0,.18)}
+.cover h1{font-size:70px;max-width:none}
+.cover .panel p{font:500 30px/1.35 Inter;color:var(--mute);margin-top:16px}
+.cover .logo{top:40px;bottom:auto}
+.cover .sw{position:absolute;right:70px;bottom:52px;font:700 26px Inter;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+
+/* boşluğu doldur */
+.wrap{padding-top:64px}
+h1{font-size:70px}
+.main{margin-top:34px;padding:24px 30px;grid-template-columns:170px 1fr}
+.main img{width:170px;height:170px}
+.main b{font-size:33px}.main span{font-size:27px}
+.lead{font-size:33px;margin-top:34px}
+.grid{gap:20px;margin-top:18px}
+.s{padding:24px 22px;grid-template-columns:130px 1fr}
+.s img{width:130px;height:130px}
+.s b{font-size:29px}.s span{font-size:23px}
+.act{margin-top:30px;padding:26px 30px}
+.act p{font-size:33px}.act p span{font-size:24px}
+.cover h1{font-size:72px}
+.main{margin-top:46px}.lead{margin-top:46px}.grid{gap:26px;margin-top:22px}.act{margin-top:48px}
