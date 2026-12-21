@@ -695,7 +695,16 @@ function drawEndcard(lt) {
   if (bg) {   // soft cream panel behind the rows so they read over the leaf shadows
     const pa = easeOut(prog(lt, .9, 1.5));
     ctx.save(); ctx.globalAlpha *= pa * .78; ctx.fillStyle = '#FBF8F2'; ctx.shadowColor = 'rgba(80,70,50,.12)'; ctx.shadowBlur = 30;
-    roundRect(70, 560 + ctaDY, 780, EP.ctaNote ? 470 : 400, 34); ctx.fill(); ctx.restore();
+    let panelH = EP.ctaNote ? 470 : 400;
+    if (EP.ctaSize && EP.ctaFit !== false && !EP.ctaNote && !vis.some(r => r.k === 'save')) {   // panel fits the text (ctaSize rows only)
+      const cs = EP.ctaSize, fnt = `400 ${cs}px ${rows[1].font.replace(/^\d+ \d+px /, '')}`; let yy = 0, lastBottom = 0;
+      vis.forEach(r => {
+        const lines = ['']; r.txt.split('\n').forEach((para, pi) => { if (pi > 0) lines.push(''); para.split(' ').forEach(w => { const tr = lines[lines.length - 1] ? lines[lines.length - 1] + ' ' + w : w; if (measure(tr, fnt) > WRAP && lines[lines.length - 1]) lines.push(w); else lines[lines.length - 1] = tr; }); });
+        lastBottom = yy + 8 + (lines.length - 1) * cs * 1.22 + cs * .3; yy += lines.length * cs * 1.22 + 46;
+      });
+      panelH = Math.round(80 + lastBottom + 40);   // episode.ctaFit:false keeps the old fixed 400 px panel
+    }
+    roundRect(70, 560 + ctaDY, 780, panelH, 34); ctx.fill(); ctx.restore();
   }
   vis.forEach((r, i) => {
     const a = easeOut(prog(lt, r.t, r.t + .5)), dx = (1 - a) * 20;
