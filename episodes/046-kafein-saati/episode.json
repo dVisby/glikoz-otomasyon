@@ -1,0 +1,140 @@
+{
+ "id": "046",
+ "slug": "kafein-saati",
+ "title": "Kafeini kaçta kesmeli?",
+ "coverTitle": "",
+ "coverSub": "",
+ "date": "2026-12-21",
+ "voice": {
+  "name": "AURA VOX",
+  "voice_id": "jk1pqab9OzEmS07w0u2T",
+  "model": "eleven_v4"
+ },
+ "caption": "Kafeini kaçta kesmeli? Genel öneri, yatıştan en az 8 saat önce: yatış saatin 23:00 ise son kahven 15:00.\n\nKafeinin vücuttan yarı yarıya atılması kişiye göre 2 ile 12 saat arasında değişiyor. Sigara bu süreyi kısaltıyor, ileri gebelik yaklaşık 2 kat uzatıyor; bu yüzden aynı kahve herkesi aynı etkilemiyor.\n\n12 kişilik bir çalışmada 400 mg kafein yatıştan 0, 3 ya da 6 saat önce alındı; ölçümlere göre uyku süresi üçünde de yaklaşık 1 saat kısaldı.\n\nFDA, çoğu yetişkin için günde 400 mg kafeini (2–3 büyük kupa filtre kahve) olumsuz etkiyle ilişkilendirilmeyen miktar olarak veriyor. Ama bir büyük kupadaki kafein, kahvenin cinsine göre 113 ile 247 mg arasında değişebiliyor.\n\nKafein uykuyu böldüğünde ertesi gün yorgunluk seni daha çok kahveye itebilir; bu da kısır döngüye dönüşebilir.\n\n💾 Kaydet: kendi son kahve saatini hesaplarken lazım olacak · 💬 Sen son kahveni kaçta içiyorsun? · 📤 Geç saatte kahve içen arkadaşına gönder\n\n#uyku #kafein #sağlıklıyaşam #enerji",
+ "sources": [
+  "Sleep Foundation, Caffeine and Sleep",
+  "Drake C ve ark., Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed, J Clin Sleep Med 2013 (12 kişi)",
+  "FDA, Spilling the Beans: How Much Caffeine Is Too Much?"
+ ],
+ "hashtags": [
+  "#uyku",
+  "#kafein",
+  "#sağlıklıyaşam",
+  "#enerji"
+ ],
+ "notes": "Sessiz Reels, onaylı metin: claude/final-kafein-reels.md. Tek görsel (Canva AI, akşam kahvesi), her sahnede farklı kadraj. Ayrı kaynak sahnesi yok. Kapak metinsiz.",
+ "coverImg": "img/kahve.jpg",
+ "cta": {
+  "save": "",
+  "comment": "",
+  "share": "Geç saatte kahve içen\narkadaşına gönder"
+ },
+ "theme": "krem",
+ "capSize": 54,
+ "ctaSize": 50,
+ "kenBurns": true,
+ "captionDisclaimer": false,
+ "pillY": 760,
+ "badgeY": 130,
+ "capY": 850,
+ "srcY": 1500,
+ "srcSize": 26,
+ "ctaBgY": 1330,
+ "endGap": 0.2,
+ "endDur": 3.5,
+ "endFast": 2.5,
+ "scenes": [
+  {
+   "type": "photo",
+   "img": "img/kahve.jpg",
+   "lines": [
+    {
+     "text": "Son kahveni kaçta içmelisin?",
+     "nocap": true
+    }
+   ],
+   "kb": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ]
+   },
+   "keyword": "Son kahveni",
+   "keywordSub": "kaçta içmelisin?",
+   "hook": true
+  },
+  {
+   "type": "photo",
+   "img": "img/kahve.jpg",
+   "lines": [
+    "Genel öneri: yatıştan en az 8 saat önce"
+   ],
+   "kb": {
+    "z": [
+     1.04,
+     1.1
+    ],
+    "x": [
+     30,
+     30
+    ],
+    "y": [
+     0,
+     0
+    ]
+   },
+   "source": "Kaynak: Sleep Foundation"
+  },
+  {
+   "type": "photo",
+   "img": "img/kahve.jpg",
+   "lines": [
+    "Bir araştırmada, yatmadan 6 saat önce alınan 400 mg kafein (2–3 büyük kupa kadar) uykuyu 1 saatten fazla kısalttı."
+   ],
+   "kb": {
+    "z": [
+     1.1,
+     1.04
+    ],
+    "x": [
+     -20,
+     -20
+    ],
+    "y": [
+     -30,
+     -30
+    ]
+   },
+   "source": "Kaynak: Drake ve ark., 2013 · FDA"
+  },
+  {
+   "type": "photo",
+   "img": "img/kahve.jpg",
+   "lines": [
+    "Yatış 23:00 ise son kahve 15:00. Kafeine hassas veya gebelik dönemindeysen bu saati daha da erkene çek."
+   ],
+   "kb": {
+    "z": [
+     1.0,
+     1.07
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ]
+   }
+  }
+ ]
+}
