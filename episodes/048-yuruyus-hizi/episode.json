@@ -1,0 +1,181 @@
+{
+ "id": "048",
+ "slug": "yuruyus-hizi",
+ "title": "Yürüyüş hızın sağlığın hakkında ne söylüyor?",
+ "coverTitle": "",
+ "coverSub": "",
+ "date": "2026-12-22",
+ "voice": {
+  "name": "AURA VOX",
+  "voice_id": "jk1pqab9OzEmS07w0u2T",
+  "model": "eleven_v4"
+ },
+ "caption": "Yürüyüş hızın sağlığın hakkında ne söylüyor? 🚶 Evde 4 metre işaretle, rahat tempoda yürü, süreni ölç: 4 saniye saniyede 1 metre demek. 34 binden fazla yaşlıyı kapsayan bir analizde yürüyüş hızının her 0,1 m/sn artışı, ölüm riskinde yaklaşık %12 daha düşüklükle ilişkiliydi. Çalışma 65 yaş üstüyle yapıldı ve gözlemsel; bu bir tanı değil.\n\n💾 Kaydet ve bu akşam dene · 💬 Kaç saniye çıktı? · 📤 Yürüyüş arkadaşına gönder\n\n#longevity #sağlıklıyaşlanma #yürüyüş #wellness",
+ "sources": [
+  "Studenski S ve ark., Gait speed and survival in older adults, JAMA 2011"
+ ],
+ "hashtags": [
+  "#longevity",
+  "#sağlıklıyaşlanma",
+  "#yürüyüş",
+  "#wellness"
+ ],
+ "notes": "Sessiz Reels. Tek görsel (Canva AI, koridorda 4 m şerit), her sahnede farklı kadraj. Ayrı kaynak sahnesi yok. Kapak metinsiz.",
+ "coverImg": "img/yuruyus.jpg",
+ "cta": {
+  "save": "",
+  "comment": "",
+  "share": "Yürüyüş arkadaşına gönder"
+ },
+ "theme": "krem",
+ "capSize": 54,
+ "ctaSize": 50,
+ "kenBurns": true,
+ "captionDisclaimer": false,
+ "pillY": 520,
+ "badgeY": 130,
+ "capY": 610,
+ "srcY": 1620,
+ "srcSize": 26,
+ "ctaBgY": 1330,
+ "endGap": 0.2,
+ "endDur": 3.5,
+ "endFast": 2.5,
+ "scenes": [
+  {
+   "type": "photo",
+   "img": "img/yuruyus.jpg",
+   "lines": [
+    {
+     "text": "Evde 4 metre ölç: yürüyüş hızın sağlığın hakkında ne söylüyor?",
+     "nocap": true
+    }
+   ],
+   "kb": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ]
+   },
+   "keyword": "Evde 4 metre ölç:",
+   "keywordSub": "yürüyüş hızın sağlığın hakkında ne söylüyor?",
+   "hook": true
+  },
+  {
+   "type": "photo",
+   "img": "img/yuruyus.jpg",
+   "lines": [
+    "Evde 4 metre işaretle. Rahat tempoda yürü ve süreni tut."
+   ],
+   "kb": {
+    "z": [
+     1.04,
+     1.1
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "type": "photo",
+   "img": "img/yuruyus.jpg",
+   "lines": [
+    "4 saniye = saniyede 1 metre.",
+    "Hız = 4 ÷ süre (sn)"
+   ],
+   "kb": {
+    "z": [
+     1.1,
+     1.04
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "type": "photo",
+   "img": "img/yuruyus.jpg",
+   "lines": [
+    "34 bin yaşlıyı izleyen bir analizde, hızın her 0,1 m/sn artışı ölüm riskinde yaklaşık %12 daha düşüklükle ilişkiliydi."
+   ],
+   "kb": {
+    "z": [
+     1.0,
+     1.07
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ]
+   },
+   "source": "Kaynak: Studenski ve ark., JAMA 2011"
+  },
+  {
+   "type": "photo",
+   "img": "img/yuruyus.jpg",
+   "lines": [
+    "Yazarlar yürüyüş hızını, birçok organ sisteminin işleyişini yansıtan basit bir canlılık göstergesi olarak tanımlıyor."
+   ],
+   "kb": {
+    "z": [
+     1.06,
+     1.0
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ]
+   },
+   "source": "Kaynak: Studenski ve ark., JAMA 2011"
+  },
+  {
+   "type": "photo",
+   "img": "img/yuruyus.jpg",
+   "lines": [
+    "Çalışma 65 yaş üstüyle yapıldı ve gözlemsel; bu bir tanı değil."
+   ],
+   "kb": {
+    "z": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ]
+   }
+  }
+ ]
+}

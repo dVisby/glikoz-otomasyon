@@ -1,0 +1,184 @@
+{
+ "id": "047",
+ "slug": "ogle-uykusu",
+ "title": "Öğle uykusu: 20 dk mı, 2 saat mi?",
+ "coverTitle": "",
+ "coverSub": "",
+ "date": "2026-12-22",
+ "voice": {
+  "name": "AURA VOX",
+  "voice_id": "jk1pqab9OzEmS07w0u2T",
+  "model": "eleven_v4"
+ },
+ "caption": "Öğle uykusu kaç dakika olmalı? Çoğu uzman 15–20 dakikayı öneriyor; 30–60 dakikalık uykularda uyanınca sersemlik görülebiliyor, 1 saati geçince gece uykusu bozulabilir. 😴\n\n💾 Kaydet: öğle arasında lazım olacak · 💬 Sen kaç dakika uyuyorsun? · 📤 Öğle uykusundan sonra 'kafam zonkluyor' diyene gönder\n\n#uyku #öğleuykusu #enerji #sağlıklıyaşam",
+ "sources": [
+  "Cleveland Clinic, Are long naps bad for you",
+  "NIOSH/CDC, Nap duration",
+  "Brooks A, Lack L. Sleep 2006"
+ ],
+ "hashtags": [
+  "#uyku",
+  "#öğleuykusu",
+  "#enerji",
+  "#sağlıklıyaşam"
+ ],
+ "notes": "Sessiz Reels. Tek görsel (Canva AI, kanepe + saat), her sahnede farklı kadraj. Ayrı kaynak sahnesi yok. Kapak metinsiz.",
+ "coverImg": "img/ogle.jpg",
+ "cta": {
+  "save": "",
+  "comment": "",
+  "share": "Öğle uykusundan sonra\nkafası zonklayana gönder"
+ },
+ "theme": "krem",
+ "capSize": 54,
+ "ctaSize": 50,
+ "kenBurns": true,
+ "captionDisclaimer": false,
+ "pillY": 520,
+ "badgeY": 130,
+ "capY": 610,
+ "srcY": 1620,
+ "srcSize": 26,
+ "ctaBgY": 1330,
+ "endGap": 0.2,
+ "endDur": 3.5,
+ "endFast": 2.5,
+ "scenes": [
+  {
+   "type": "photo",
+   "img": "img/ogle.jpg",
+   "lines": [
+    {
+     "text": "Öğle uykusu: 20 dk mı, 2 saat mi?",
+     "nocap": true
+    }
+   ],
+   "kb": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ]
+   },
+   "keyword": "Öğle uykusu:",
+   "keywordSub": "20 dk mı, 2 saat mi?",
+   "hook": true
+  },
+  {
+   "type": "photo",
+   "img": "img/ogle.jpg",
+   "lines": [
+    "15–20 dk: daha uyanık"
+   ],
+   "kb": {
+    "z": [
+     1.04,
+     1.1
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ]
+   },
+   "source": "Kaynak: Cleveland Clinic · NIOSH"
+  },
+  {
+   "type": "photo",
+   "img": "img/ogle.jpg",
+   "lines": [
+    "30–60 dk: uyanınca sersemlik olabilir"
+   ],
+   "kb": {
+    "z": [
+     1.1,
+     1.04
+    ],
+    "x": [
+     -20,
+     -20
+    ],
+    "y": [
+     0,
+     0
+    ]
+   },
+   "source": "Kaynak: NIOSH · Brooks ve Lack, 2006"
+  },
+  {
+   "type": "photo",
+   "img": "img/ogle.jpg",
+   "lines": [
+    "~90 dk: bir uyku döngüsü, sersemlik daha az"
+   ],
+   "kb": {
+    "z": [
+     1.0,
+     1.07
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ]
+   },
+   "source": "Kaynak: NIOSH"
+  },
+  {
+   "type": "photo",
+   "img": "img/ogle.jpg",
+   "lines": [
+    "1 saati geçerse gece uykusu bozulabilir"
+   ],
+   "kb": {
+    "z": [
+     1.06,
+     1.0
+    ],
+    "x": [
+     20,
+     20
+    ],
+    "y": [
+     0,
+     0
+    ]
+   },
+   "source": "Kaynak: Cleveland Clinic"
+  },
+  {
+   "type": "photo",
+   "img": "img/ogle.jpg",
+   "lines": [
+    "Çoğu kişi için en rahat: 15–20 dk"
+   ],
+   "kb": {
+    "z": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ]
+   }
+  }
+ ]
+}
