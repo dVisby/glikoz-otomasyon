@@ -1,0 +1,119 @@
+{
+ "id": "049",
+ "slug": "ogle-uykusu-kisa",
+ "title": "Öğle uykusundan sersem mi uyanıyorsun?",
+ "coverTitle": "",
+ "coverSub": "",
+ "date": "2026-12-26",
+ "voice": {
+  "name": "AURA VOX",
+  "voice_id": "jk1pqab9OzEmS07w0u2T",
+  "model": "eleven_v4"
+ },
+ "caption": "Öğle uykusundan dinç değil de “hangi yıldayız?” diyerek uyanıyorsan, sorun uyuman değil süresi olabilir. ⏳\n\nÖğle uykusunda süre vücuda şöyle yansıyor:\n\n🟢 15–20 dk: Derin uykuya geçmeden uyanırsın; uyanıklık artar. Çoğu uzman için en rahat süre bu.\n\n🟡 30–60 dk: Derin uykuya yaklaşırken uyanmak “uyku ataleti” denen sersemliğe yol açabilir.\n\n🟢 ~90 dk: Bir uyku döngüsü tamamlanır; sersemlik daha az olabilir.\n\n🔴 1 saatten uzun: Gece uykusunu bozabileceği için genelde önerilmez.\n\n💡 Gün ortasında tazelenmek için alarmı 20 dakikaya kur.\n\n💾 Kaydet: öğle arasında lazım olacak · 💬 Sen kaç dakika uyuyorsun? · 📤 “20 dakika uzanayım” deyip akşam uyanana gönder\n\nKaynaklar: Cleveland Clinic, NIOSH/CDC, Brooks ve Lack (Sleep, 2006)\n\n#uyku #öğleuykusu #enerji #sağlıklıyaşam",
+ "sources": [
+  "Cleveland Clinic, Are long naps bad for you",
+  "NIOSH/CDC, Nap duration",
+  "Brooks A, Lack L. Sleep 2006"
+ ],
+ "hashtags": [
+  "#uyku",
+  "#öğleuykusu",
+  "#enerji",
+  "#sağlıklıyaşam"
+ ],
+ "notes": "Kısa (8 sn çekirdek) sessiz Reels; kullanıcı önerisinden düzeltilerek: 'her 15 dk'da uyku evresi' iddiası çıkarıldı (kaynaksız/yanlış), 'tehlikeli bölge' yumuşatıldı. Tek görsel, 3 kadraj.",
+ "coverImg": "img/ogle.jpg",
+ "cta": {
+  "save": "",
+  "comment": "",
+  "share": "“20 dakika uzanayım” diyen\narkadaşına gönder"
+ },
+ "theme": "krem",
+ "capSize": 54,
+ "ctaSize": 50,
+ "kenBurns": true,
+ "captionDisclaimer": false,
+ "pillY": 520,
+ "badgeY": 130,
+ "capY": 610,
+ "srcY": 1620,
+ "srcSize": 26,
+ "ctaBgY": 1330,
+ "endGap": 0.2,
+ "endDur": 3.5,
+ "endFast": 2.5,
+ "scenes": [
+  {
+   "type": "photo",
+   "img": "img/ogle.jpg",
+   "lines": [
+    {
+     "text": "Öğle uykusundan sersem mi uyanıyorsun? Sorun süresi olabilir.",
+     "nocap": true
+    }
+   ],
+   "kb": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ]
+   },
+   "keyword": "Sersem mi uyanıyorsun?",
+   "keywordSub": "Sorun uyuman değil, süresi olabilir",
+   "hook": true
+  },
+  {
+   "type": "photo",
+   "img": "img/ogle.jpg",
+   "lines": [
+    "Derin uykuda uyanmak sersemlik yapar; en çok 30–60 dk'lık uykularda görülebiliyor."
+   ],
+   "kb": {
+    "z": [
+     1.1,
+     1.04
+    ],
+    "x": [
+     -20,
+     -20
+    ],
+    "y": [
+     0,
+     0
+    ]
+   },
+   "source": "Kaynak: NIOSH · Brooks ve Lack, 2006"
+  },
+  {
+   "type": "photo",
+   "img": "img/ogle.jpg",
+   "lines": [
+    "Çoğu kişi için en rahat süre 15–20 dk. Alarmı 20 dakikaya kur."
+   ],
+   "kb": {
+    "z": [
+     1.0,
+     1.08
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ]
+   },
+   "source": "Kaynak: Cleveland Clinic"
+  }
+ ]
+}
