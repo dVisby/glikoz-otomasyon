@@ -751,7 +751,7 @@ async function setup(episode, timing) {
   EP = episode;
   Object.assign(C, THEMES[episode.theme || 'krem']);
   const endStart = timing.lines[timing.lines.length - 1].end + (EP.endGap != null ? EP.endGap : 0.9);
-  TL = { total: endStart + (EP.endDur || ENDCARD_DUR), endStart, scenes: [], captions: [] };
+  TL = { total: endStart + (EP.noEnd ? 0.3 : (EP.endDur || ENDCARD_DUR)), endStart, scenes: [], captions: [] };   // episode.noEnd: no logo/CTA card, video ends with a short fade
   let li = 0;
   episode.scenes.forEach(sc => {
     const n = sc.lines.length, lines = timing.lines.slice(li, li + n);
@@ -770,10 +770,10 @@ async function setup(episode, timing) {
     li += n;
   });
   TL.scenes.forEach((s, i) => {
-    s._end = i + 1 < TL.scenes.length ? TL.scenes[i + 1]._start + .35 : TL.endStart + .4;
+    s._end = i + 1 < TL.scenes.length ? TL.scenes[i + 1]._start + .35 : (EP.noEnd ? TL.total + 1 : TL.endStart + .4);
     s.dur = s._end - s._start; s.L = s._lines.map(l => l.start - s._start);
   });
-  TL.captions.forEach((c, i) => { c.end = i + 1 < TL.captions.length ? TL.captions[i + 1].start : TL.endStart + .2;
+  TL.captions.forEach((c, i) => { c.end = i + 1 < TL.captions.length ? TL.captions[i + 1].start : (EP.noEnd ? TL.total + 1 : TL.endStart + .2);
     const ns = TL.scenes[c._sc + 1]; if (ns) c.end = Math.min(c.end, ns._start + .1); });   // a caption never spills into the next scene
   // host clips (AI presenter video drawn behind captions): window = span of the listed scenes unless "end" is given
   TL.host = ((episode.host && episode.host.clips) || []).map(c => {
@@ -921,7 +921,7 @@ function render(t) {
   });
   drawHost(t);
   drawCaptions(t);
-  if (t > TL.endStart - .3) { ctx.save(); ctx.globalAlpha = fadeWin(t, TL.endStart, TL.total + 5, .4); drawEndcard(t - TL.endStart); ctx.restore(); }
+  if (!EP.noEnd && t > TL.endStart - .3) { ctx.save(); ctx.globalAlpha = fadeWin(t, TL.endStart, TL.total + 5, .4); drawEndcard(t - TL.endStart); ctx.restore(); }
   if (t > TL.total - .5 && !EP.holdEnd) { ctx.save(); ctx.globalAlpha = prog(t, TL.total - .5, TL.total); ctx.fillStyle = C.fade; ctx.fillRect(0, 0, W, H); ctx.restore(); }
 }
 function audioEvents() {

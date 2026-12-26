@@ -65,3 +65,4 @@
 - 2026-12-08: Yan yana karşılaştırma görseli için `tools/vs.py` (iki görselin orta yarıları + beyaz değer kartları, yüksek olan kiremit). photo sahnesinde yeni `noBottomShade` (alt kararma yok; görselde beyaz kart varken). Canva görsellerini toplu almak: tek çok sayfalı tasarım → export jpg → built-in browser'da aynı kaynaktan fetch + tek kanvas indirme (Chrome eklentisi bağlı değildi).
 - 2026-12-21: Reels'te ayrı kaynak sahnesi/kartı yok (Muharrem); kaynak etiketi ilgili sahnenin sol altında. Tek görselle Reels: aynı foto farklı Ken Burns kadrajlarıyla.
 - 2026-12-21: Kapanış kartı krem paneli ctaSize satırlarında metne göre boyutlanır (engine/scenes.js; episode.ctaFit:false eski sabit 400 px).
+- 2026-12-26: episode.json `noEnd:true` → logo+CTA kapanış kartı eklenmez, video son sahnede 0,3 sn solarak biter (engine/scenes.js, tools/glikoz.py contact sheet). Sürekli zoom için sahnelerin kb.z aralıkları ardışık bağlanır (1.0→1.02→1.04→1.06).

@@ -103,3 +103,4 @@
 - 2026-12-22: 047 öğle uykusu ve 048 yürüyüş hızı sessiz Reels. Her biri tek Canva görseli (044 tasarım kopyası + update_fill + JPG export); indirme built-in browser fetch+a[download] (Mac'te kaydetme penceresi açılınca kullanıcı Kaydet'e bastı) → ~/Downloads → stage. Çok satırlı sahnede timing.json'da her metin satırı için ayrı girdi gerekir (yoksa render 'start' hatası verir). Kapaklar metinsiz.
 - 2026-12-26: 047 öğle uykusu tek sayfa infografik (infografik/ogle-uykusu, kadin-kalp-krizi stilinde; Playwright ekran görüntüsü).
 - 2026-12-26: 049 öğle uykusu kısa Reels (kullanıcı taslağı kontrol edilip düzeltildi).
+- 2026-12-26: 049 kapanış kartı kaldırıldı (yeni `noEnd` seçeneği), süreler 3/4/3 sn, sürekli zoom %100→%106.

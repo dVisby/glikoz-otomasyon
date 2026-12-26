@@ -22,7 +22,7 @@
   "#enerji",
   "#sağlıklıyaşam"
  ],
- "notes": "Kısa (8 sn çekirdek) sessiz Reels; kullanıcı önerisinden düzeltilerek: 'her 15 dk'da uyku evresi' iddiası çıkarıldı (kaynaksız/yanlış), 'tehlikeli bölge' yumuşatıldı. Tek görsel, 3 kadraj.",
+ "notes": "Kısa (8 sn çekirdek) sessiz Reels; kullanıcı önerisinden düzeltilerek: 'her 15 dk'da uyku evresi' iddiası çıkarıldı (kaynaksız/yanlış), 'tehlikeli bölge' yumuşatıldı. Tek görsel, 3 kadraj. Kapanış kartı yok (noEnd). Süre 3+4+3 sn; sürekli yavaş zoom %100→%106.",
  "coverImg": "img/ogle.jpg",
  "cta": {
   "save": "",
@@ -40,7 +40,7 @@
  "srcY": 1620,
  "srcSize": 26,
  "ctaBgY": 1330,
- "endGap": 0.2,
+ "endGap": 0.0,
  "endDur": 3.5,
  "endFast": 2.5,
  "scenes": [
@@ -56,7 +56,7 @@
    "kb": {
     "z": [
      1.0,
-     1.06
+     1.02
     ],
     "x": [
      0,
@@ -79,12 +79,12 @@
    ],
    "kb": {
     "z": [
-     1.1,
+     1.02,
      1.04
     ],
     "x": [
-     -20,
-     -20
+     0,
+     0
     ],
     "y": [
      0,
@@ -101,8 +101,8 @@
    ],
    "kb": {
     "z": [
-     1.0,
-     1.08
+     1.04,
+     1.06
     ],
     "x": [
      0,
@@ -115,5 +115,6 @@
    },
    "source": "Kaynak: Cleveland Clinic · NIOSH"
   }
- ]
+ ],
+ "noEnd": true
 }
