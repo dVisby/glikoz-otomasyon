@@ -1,0 +1,30 @@
+:root{--ink:#24301F;--olive:#4E6B45;--leaf:#7FA06A;--tile:#C8573A;--amber:#D89A3A;--card:#FBFDF8;--mute:#55604E}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1350px;font-family:'Inter';color:var(--ink);position:relative;overflow:hidden;background:url(bg.jpg) center/cover}
+.veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(244,240,230,.94),rgba(238,234,222,.96))}
+.wrap{position:relative;z-index:1;padding:64px 70px 0}
+h1{font:800 72px/1.05 Inter;letter-spacing:-1.8px;max-width:860px}
+h1 em{font-style:normal;color:var(--olive)}
+.sub{font:500 31px/1.35 Inter;color:var(--mute);margin-top:18px}
+.rows{margin-top:34px;display:flex;flex-direction:column;gap:18px}
+.r{background:var(--card);border-radius:24px;padding:22px 28px;display:grid;grid-template-columns:190px 1fr;gap:26px;align-items:center;box-shadow:0 6px 18px rgba(80,70,50,.08);border-left:14px solid var(--c)}
+.r .t{font:800 46px/1 Inter;color:var(--c);letter-spacing:-1px}
+.r .t small{display:block;font:700 22px Inter;letter-spacing:0;color:var(--mute);margin-top:6px}
+.r b{display:block;font:800 33px/1.2 Inter}
+.r span{display:block;font:400 25px/1.3 Inter;color:var(--mute);margin-top:6px}
+.g{--c:var(--leaf)}.a{--c:var(--amber)}.o{--c:var(--olive)}.x{--c:var(--tile)}
+.act{margin-top:26px;background:var(--olive);color:#fff;border-radius:24px;padding:24px 32px;display:flex;align-items:center;gap:24px}
+.act .n{font:800 52px Inter;background:#fff;color:var(--olive);border-radius:18px;padding:6px 20px;white-space:nowrap}
+.act p{font:700 33px/1.25 Inter}
+.act p span{display:block;font:500 24px/1.3 Inter;opacity:.95;margin-top:4px}
+.src{position:absolute;left:70px;bottom:34px;font:400 15.5px/1.45 'DejaVu Sans Mono',monospace;color:#3d3a2f;max-width:780px;z-index:2}
+.logo{position:absolute;right:58px;bottom:28px;width:112px;height:112px;border-radius:50%;background:#FFFDF8;display:flex;align-items:center;justify-content:center;z-index:2;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+.logo img{width:98px}
+.wrap{padding-top:78px}
+.sub{margin-top:24px}
+.rows{margin-top:48px;gap:26px}
+.r{padding:34px 30px}
+.r .t{font-size:52px}.r b{font-size:36px}.r span{font-size:27px}
+.act{margin-top:44px;padding:32px 34px}
+.act p{font-size:35px}
+.rows{margin-top:40px;gap:22px}.act{margin-top:34px}
