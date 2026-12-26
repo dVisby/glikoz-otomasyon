@@ -10,7 +10,7 @@
   "voice_id": "jk1pqab9OzEmS07w0u2T",
   "model": "eleven_v4"
  },
- "caption": "Öğle uykusundan dinç değil de “hangi yıldayız?” diyerek uyanıyorsan, sorun uyuman değil süresi olabilir. ⏳\n\nÖğle uykusunda süre vücuda şöyle yansıyor:\n\n🟢 15–20 dk: Derin uykuya geçmeden uyanırsın; uyanıklık artar. Çoğu uzman için en rahat süre bu.\n\n🟡 30–60 dk: Derin uykuya yaklaşırken uyanmak “uyku ataleti” denen sersemliğe yol açabilir.\n\n🟢 ~90 dk: Bir uyku döngüsü tamamlanır; sersemlik daha az olabilir.\n\n🔴 1 saatten uzun: Gece uykusunu bozabileceği için genelde önerilmez.\n\n💡 Gün ortasında tazelenmek için alarmı 20 dakikaya kur.\n\n💾 Kaydet: öğle arasında lazım olacak · 💬 Sen kaç dakika uyuyorsun? · 📤 “20 dakika uzanayım” deyip akşam uyanana gönder\n\nKaynaklar: Cleveland Clinic, NIOSH/CDC, Brooks ve Lack (Sleep, 2006)\n\n#uyku #öğleuykusu #enerji #sağlıklıyaşam",
+ "caption": "Öğle uykusundan dinç değil de “hangi yıldayız?” diyerek uyanıyorsan, sorun uyuman değil süresi olabilir. ⏳\n\nÖğle uykusunda süre vücuda şöyle yansıyor:\n\n🟢 15–20 dk: Derin uykuya geçmeden uyanırsın; uyanıklık artar. Çoğu uzman için en rahat süre bu.\n\n🟡 30–60 dk: Derin uykuya yaklaşırken uyanmak “uyku ataleti” denen sersemliğe yol açabilir.\n\n🟢 ~90 dk: Bir uyku döngüsü tamamlanır; sersemlik daha az olabilir.\n\n🔴 1 saatten uzun: Gece uykusunu bozabileceği için genelde önerilmez.\n\n💡 Gün ortasında tazelenmek için alarmı 20 dakikaya kur.\n\n💾 Kaydet: öğle arasında lazım olacak · 💬 Sen kaç dakika uyuyorsun? · 📤 “20 dakika” diye yatıp akşam uyanana gönder\n\nKaynaklar: Cleveland Clinic, NIOSH/CDC, Brooks ve Lack (Sleep, 2006)\n\n#uyku #öğleuykusu #enerji #sağlıklıyaşam",
  "sources": [
   "Cleveland Clinic, Are long naps bad for you",
   "NIOSH/CDC, Nap duration",
@@ -27,7 +27,7 @@
  "cta": {
   "save": "",
   "comment": "",
-  "share": "“20 dakika uzanayım” diyen\narkadaşına gönder"
+  "share": "20 dakika diye yatıp\nakşam uyanana gönder"
  },
  "theme": "krem",
  "capSize": 54,
@@ -49,7 +49,7 @@
    "img": "img/ogle.jpg",
    "lines": [
     {
-     "text": "Öğle uykusundan sersem mi uyanıyorsun? Sorun süresi olabilir.",
+     "text": "Öğle uykusundan sersem uyanıyorsan sorun uyuman değil, süresi olabilir.",
      "nocap": true
     }
    ],
@@ -67,15 +67,15 @@
      0
     ]
    },
-   "keyword": "Sersem mi uyanıyorsun?",
-   "keywordSub": "Sorun uyuman değil, süresi olabilir",
+   "keyword": "Öğle uykusundan sersem uyanıyorsan,",
+   "keywordSub": "sorun uyuman değil, süresi olabilir.",
    "hook": true
   },
   {
    "type": "photo",
    "img": "img/ogle.jpg",
    "lines": [
-    "Derin uykuda uyanmak sersemlik yapar; en çok 30–60 dk'lık uykularda görülebiliyor."
+    "Uyku yaklaşık 90 dakikalık döngülerle ilerler; derin uykunun ortasında uyanmak sersemlik yapar."
    ],
    "kb": {
     "z": [
@@ -97,7 +97,7 @@
    "type": "photo",
    "img": "img/ogle.jpg",
    "lines": [
-    "Çoğu kişi için en rahat süre 15–20 dk. Alarmı 20 dakikaya kur."
+    "İdeal süreleri ve kaçınman gereken aralığı açıklamaya bıraktım 👇"
    ],
    "kb": {
     "z": [
@@ -113,7 +113,7 @@
      0
     ]
    },
-   "source": "Kaynak: Cleveland Clinic"
+   "source": "Kaynak: Cleveland Clinic · NIOSH"
   }
  ]
 }
