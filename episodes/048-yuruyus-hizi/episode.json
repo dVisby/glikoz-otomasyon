@@ -10,7 +10,7 @@
   "voice_id": "jk1pqab9OzEmS07w0u2T",
   "model": "eleven_v4"
  },
- "caption": "Yürüyüş hızın sağlığın hakkında ne söylüyor? 🚶 Evde 4 metre işaretle, rahat tempoda yürü, süreni ölç: 4 saniye saniyede 1 metre demek. Çalışmada 1,0 m/sn ve üzeri hızlar (yani 4 saniye ve altı) yaşa göre beklenenden daha uzun sağkalımla ilişkiliydi; daha yavaş olman bir tanı değildir. 34 binden fazla yaşlıyı kapsayan bir analizde yürüyüş hızının her 0,1 m/sn artışı, ölüm riskinde yaklaşık %12 daha düşüklükle ilişkiliydi. Çalışma 65 yaş üstüyle yapıldı ve gözlemsel; bu bir tanı değil.\n\n💾 Kaydet ve bu akşam dene · 💬 Kaç saniye çıktı? · 📤 Yürüyüş arkadaşına gönder\n\n#longevity #sağlıklıyaşlanma #yürüyüş #yürüyüşhızı #evdesağlıktesti",
+ "caption": "Yürüyüş hızın sağlığın hakkında ne söylüyor? 🚶 Evde 4 metre işaretle, rahat tempoda yürü, süreni ölç: 4 saniye saniyede 1 metre demek. Çalışmada 1,0 m/sn ve üzeri hızlar (yani 4 saniye ve altı) yaşa göre beklenenden daha uzun sağkalımla ilişkiliydi; daha yavaş olman bir tanı değildir. 34 binden fazla yaşlıyı kapsayan bir analizde yürüyüş hızının her 0,1 m/sn artışı, *lüm riskinde yaklaşık %12 daha düşüklükle ilişkiliydi. Çalışma 65 yaş üstüyle yapıldı ve gözlemsel; bu bir tanı değil.\n\n💾 Kaydet ve bu akşam dene · 💬 Kaç saniye çıktı? · 📤 Yürüyüş arkadaşına gönder\n\n#longevity #sağlıklıyaşlanma #yürüyüş #yürüyüşhızı #evdesağlıktesti",
  "sources": [
   "Studenski S ve ark., Gait speed and survival in older adults, JAMA 2011"
  ],
@@ -117,7 +117,7 @@
    "type": "photo",
    "img": "img/yuruyus.jpg",
    "lines": [
-    "34 bin yaşlıyı izleyen bir analizde, hızın her 0,1 m/sn artışı ölüm riskinde yaklaşık %12 daha düşüklükle ilişkiliydi."
+    "34 bin yaşlıyı izleyen bir analizde, hızın her 0,1 m/sn artışı *lüm riskinde yaklaşık %12 daha düşüklükle ilişkiliydi."
    ],
    "kb": {
     "z": [
