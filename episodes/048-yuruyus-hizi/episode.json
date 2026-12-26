@@ -10,7 +10,7 @@
   "voice_id": "jk1pqab9OzEmS07w0u2T",
   "model": "eleven_v4"
  },
- "caption": "Yürüyüş hızın sağlığın hakkında ne söylüyor? 🚶 Evde 4 metre işaretle, rahat tempoda yürü, süreni ölç: 4 saniye saniyede 1 metre demek. 34 binden fazla yaşlıyı kapsayan bir analizde yürüyüş hızının her 0,1 m/sn artışı, ölüm riskinde yaklaşık %12 daha düşüklükle ilişkiliydi. Çalışma 65 yaş üstüyle yapıldı ve gözlemsel; bu bir tanı değil.\n\n💾 Kaydet ve bu akşam dene · 💬 Kaç saniye çıktı? · 📤 Yürüyüş arkadaşına gönder\n\n#longevity #sağlıklıyaşlanma #yürüyüş #wellness",
+ "caption": "Yürüyüş hızın sağlığın hakkında ne söylüyor? 🚶 Evde 4 metre işaretle, rahat tempoda yürü, süreni ölç: 4 saniye saniyede 1 metre demek. Çalışmada 1,0 m/sn ve üzeri hızlar (yani 4 saniye ve altı) yaşa göre beklenenden daha uzun sağkalımla ilişkiliydi; daha yavaş olman bir tanı değildir. 34 binden fazla yaşlıyı kapsayan bir analizde yürüyüş hızının her 0,1 m/sn artışı, ölüm riskinde yaklaşık %12 daha düşüklükle ilişkiliydi. Çalışma 65 yaş üstüyle yapıldı ve gözlemsel; bu bir tanı değil.\n\n💾 Kaydet ve bu akşam dene · 💬 Kaç saniye çıktı? · 📤 Yürüyüş arkadaşına gönder\n\n#longevity #sağlıklıyaşlanma #yürüyüş #yürüyüşhızı #evdesağlıktesti",
  "sources": [
   "Studenski S ve ark., Gait speed and survival in older adults, JAMA 2011"
  ],
@@ -18,9 +18,10 @@
   "#longevity",
   "#sağlıklıyaşlanma",
   "#yürüyüş",
-  "#wellness"
+  "#yürüyüşhızı",
+  "#evdesağlıktesti"
  ],
- "notes": "Sessiz Reels. Tek görsel (Canva AI, koridorda 4 m şerit), her sahnede farklı kadraj. Ayrı kaynak sahnesi yok. Kapak metinsiz.",
+ "notes": "Sessiz Reels. Tek görsel (Canva AI, koridorda 4 m şerit), her sahnede farklı kadraj. Ayrı kaynak sahnesi yok. Kapak metinsiz. 26.12: ekran süreleri kısaltıldı (~25 sn), sürekli yavaş zoom, çağrı kutusu yukarı, caption'a 1,0 m/sn eşiği.",
  "coverImg": "img/yuruyus.jpg",
  "cta": {
   "save": "",
@@ -37,7 +38,7 @@
  "capY": 610,
  "srcY": 1620,
  "srcSize": 26,
- "ctaBgY": 1330,
+ "ctaBgY": 1170,
  "endGap": 0.2,
  "endDur": 3.5,
  "endFast": 2.5,
@@ -54,7 +55,7 @@
    "kb": {
     "z": [
      1.0,
-     1.06
+     1.015
     ],
     "x": [
      0,
@@ -77,8 +78,8 @@
    ],
    "kb": {
     "z": [
-     1.04,
-     1.1
+     1.015,
+     1.03
     ],
     "x": [
      0,
@@ -99,7 +100,7 @@
    ],
    "kb": {
     "z": [
-     1.1,
+     1.03,
      1.04
     ],
     "x": [
@@ -120,8 +121,8 @@
    ],
    "kb": {
     "z": [
-     1.0,
-     1.07
+     1.04,
+     1.055
     ],
     "x": [
      0,
@@ -142,8 +143,8 @@
    ],
    "kb": {
     "z": [
-     1.06,
-     1.0
+     1.055,
+     1.07
     ],
     "x": [
      0,
@@ -164,7 +165,7 @@
    ],
    "kb": {
     "z": [
-     1.0,
+     1.07,
      1.08
     ],
     "x": [

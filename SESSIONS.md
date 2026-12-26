@@ -104,3 +104,4 @@
 - 2026-12-26: 047 öğle uykusu tek sayfa infografik (infografik/ogle-uykusu, kadin-kalp-krizi stilinde; Playwright ekran görüntüsü).
 - 2026-12-26: 049 öğle uykusu kısa Reels (kullanıcı taslağı kontrol edilip düzeltildi).
 - 2026-12-26: 049 kapanış kartı kaldırıldı (yeni `noEnd` seçeneği), süreler 3/4/3 sn, sürekli zoom %100→%106.
+- 2026-12-26: 048 düzeltmeleri (ekran süreleri kısaltıldı, sürekli zoom, CTA yukarı, caption/etiket); 047'ye dokunulmadı.
